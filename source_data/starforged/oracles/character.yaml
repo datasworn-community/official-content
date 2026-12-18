@@ -339,7 +339,7 @@ oracles:
                 text: Zari
                 _i18n: *ProperNoun
               - roll: { min: 99, max: 99 }
-                text: Zephyr
+                text: Zev
                 _i18n: *ProperNoun
               - roll: { min: 100, max: 100 }
                 text: Zoya
