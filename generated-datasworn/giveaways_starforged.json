@@ -772,7 +772,7 @@
   "date": "2026-10-17",
   "delve_sites": {},
   "expansion_dependencies": {
-    "required": [
+    "optional": [
       "sundered_isles"
     ]
   },

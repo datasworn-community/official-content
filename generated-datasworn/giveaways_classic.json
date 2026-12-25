@@ -296,7 +296,7 @@
   "date": "2026-04-04",
   "delve_sites": {},
   "expansion_dependencies": {
-    "required": [
+    "optional": [
       "delve"
     ]
   },

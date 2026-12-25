@@ -51,6 +51,7 @@ packages:
     license: "CC-BY-4.0"
     dependencies:
       - classic
+    optionalDependencies:
       - delve
 
   - id: starforged
@@ -85,4 +86,5 @@ packages:
     license: "CC-BY-4.0"
     dependencies:
       - starforged
+    optionalDependencies:
       - sundered_isles
