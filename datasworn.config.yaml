@@ -11,9 +11,11 @@ packages:
     migration:
       - migration/classic
     packageName: "@datasworn-community/ironsworn-classic"
-    schemaLine: "0.3"
+    schemaLine: "0.4"
     description: "Datasworn JSON data for the Ironsworn RPG."
     license: "CC-BY-NC-SA-4.0"
+    optionalDependencies:
+      - delve
 
   - id: delve
     type: expansion
@@ -23,7 +25,7 @@ packages:
     migration:
       - migration/delve
     packageName: "@datasworn-community/ironsworn-classic-delve"
-    schemaLine: "0.3"
+    schemaLine: "0.4"
     description: "Datasworn JSON data for the Ironsworn: Delve expansion."
     license: "CC-BY-NC-SA-4.0"
     dependencies:
@@ -33,7 +35,7 @@ packages:
     type: expansion
     source: source_data/lodestar
     packageName: "@datasworn-community/ironsworn-classic-lodestar"
-    schemaLine: "0.3"
+    schemaLine: "0.4"
     description: "Datasworn JSON data for the Ironsworn: Lodestar reference guide."
     license: "CC-BY-NC-SA-4.0"
     dependencies:
@@ -44,7 +46,7 @@ packages:
     type: expansion
     source: source_data/giveaways_classic
     packageName: "@datasworn-community/ironsworn-classic-giveaways"
-    schemaLine: "0.3"
+    schemaLine: "0.4"
     description: "Discord giveaway assets compatible with Ironsworn and Ironsworn: Delve."
     license: "CC-BY-4.0"
     dependencies:
@@ -60,7 +62,7 @@ packages:
     migration:
       - migration/starforged
     packageName: "@datasworn-community/starforged"
-    schemaLine: "0.3"
+    schemaLine: "0.4"
     description: "Datasworn JSON data for Ironsworn: Starforged."
     license: "CC-BY-4.0"
 
@@ -68,7 +70,7 @@ packages:
     type: expansion
     source: source_data/sundered_isles
     packageName: "@datasworn-community/sundered-isles"
-    schemaLine: "0.3"
+    schemaLine: "0.4"
     description: "Datasworn JSON data for the Starforged: Sundered Isles expansion."
     license: "CC-BY-NC-SA-4.0"
     dependencies:
@@ -78,7 +80,7 @@ packages:
     type: expansion
     source: source_data/giveaways_starforged
     packageName: "@datasworn-community/starforged-giveaways"
-    schemaLine: "0.3"
+    schemaLine: "0.4"
     description: "Discord giveaway assets compatible with Ironsworn: Starforged and Sundered Isles."
     license: "CC-BY-4.0"
     dependencies:

@@ -1,19 +1,22 @@
 {
-  "datasworn_version": "0.3.0",
+  "datasworn_version": "0.4.0",
   "packages": {
     "classic": {
       "id": "classic",
       "type": "ruleset",
-      "schemaLine": "0.3",
+      "schemaLine": "0.4",
       "packageName": "@datasworn-community/ironsworn-classic",
       "path": "classic.json",
       "description": "Datasworn JSON data for the Ironsworn RPG.",
-      "license": "CC-BY-NC-SA-4.0"
+      "license": "CC-BY-NC-SA-4.0",
+      "optionalDependencies": [
+        "delve"
+      ]
     },
     "delve": {
       "id": "delve",
       "type": "expansion",
-      "schemaLine": "0.3",
+      "schemaLine": "0.4",
       "packageName": "@datasworn-community/ironsworn-classic-delve",
       "path": "delve.json",
       "description": "Datasworn JSON data for the Ironsworn: Delve expansion.",
@@ -25,7 +28,7 @@
     "giveaways_classic": {
       "id": "giveaways_classic",
       "type": "expansion",
-      "schemaLine": "0.3",
+      "schemaLine": "0.4",
       "packageName": "@datasworn-community/ironsworn-classic-giveaways",
       "path": "giveaways_classic.json",
       "description": "Discord giveaway assets compatible with Ironsworn and Ironsworn: Delve.",
@@ -38,7 +41,7 @@
     "giveaways_starforged": {
       "id": "giveaways_starforged",
       "type": "expansion",
-      "schemaLine": "0.3",
+      "schemaLine": "0.4",
       "packageName": "@datasworn-community/starforged-giveaways",
       "path": "giveaways_starforged.json",
       "description": "Discord giveaway assets compatible with Ironsworn: Starforged and Sundered Isles.",
@@ -51,7 +54,7 @@
     "lodestar": {
       "id": "lodestar",
       "type": "expansion",
-      "schemaLine": "0.3",
+      "schemaLine": "0.4",
       "packageName": "@datasworn-community/ironsworn-classic-lodestar",
       "path": "lodestar.json",
       "description": "Datasworn JSON data for the Ironsworn: Lodestar reference guide.",
@@ -64,7 +67,7 @@
     "starforged": {
       "id": "starforged",
       "type": "ruleset",
-      "schemaLine": "0.3",
+      "schemaLine": "0.4",
       "packageName": "@datasworn-community/starforged",
       "path": "starforged.json",
       "description": "Datasworn JSON data for Ironsworn: Starforged.",
@@ -73,7 +76,7 @@
     "sundered_isles": {
       "id": "sundered_isles",
       "type": "expansion",
-      "schemaLine": "0.3",
+      "schemaLine": "0.4",
       "packageName": "@datasworn-community/sundered-isles",
       "path": "sundered_isles.json",
       "description": "Datasworn JSON data for the Starforged: Sundered Isles expansion.",
