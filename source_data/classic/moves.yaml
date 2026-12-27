@@ -666,7 +666,7 @@ moves:
           conditions:
             - method: player_choice
               roll_options:
-                - using: bonds_track
+                - using: bonds
         text: |-
           When __you retire from your life as Ironsworn__, envision two things: What you hope for, and what you fear. Then, roll the challenge dice and compare to your bonds. Momentum is ignored on this roll.
 
