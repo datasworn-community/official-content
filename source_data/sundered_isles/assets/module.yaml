@@ -466,8 +466,8 @@ assets:
                 conditions:
                 - method: player_choice
                   roll_options:
-                  - using: stat
-                    stat: supply
+                  - using: condition_meter
+                    condition_meter: supply
                   - using: asset_control
                     control: supply
                 text: When the wounded or stricken receive aid following a shipwide crisis...

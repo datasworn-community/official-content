@@ -3247,8 +3247,8 @@
                         "method": "player_choice",
                         "roll_options": [
                           {
-                            "stat": "supply",
-                            "using": "stat"
+                            "condition_meter": "supply",
+                            "using": "condition_meter"
                           },
                           {
                             "assets": null,
