@@ -31,6 +31,7 @@ npcs:
         type: npc
         nature: Ironlander
         rank: 1
+        challenge_rank: troublesome
         _source:
           <<: *Source
           page: 138
@@ -67,6 +68,7 @@ npcs:
         type: npc
         nature: Ironlander
         rank: 1
+        challenge_rank: troublesome
         _source:
           <<: *Source
           page: 139
@@ -92,6 +94,7 @@ npcs:
         type: npc
         nature: Ironlander
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 139
@@ -123,6 +126,7 @@ npcs:
         type: npc
         nature: Ironlander
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 140
@@ -156,6 +160,7 @@ npcs:
         type: npc
         nature: Ironlander
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 140
@@ -189,6 +194,7 @@ npcs:
         type: npc
         nature: Ironlander
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 141
@@ -232,6 +238,7 @@ npcs:
         type: npc
         nature: Firstborn
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 142
@@ -264,6 +271,7 @@ npcs:
         type: npc
         nature: Firstborn
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 143
@@ -296,6 +304,7 @@ npcs:
         type: npc
         nature: Firstborn
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 144
@@ -331,6 +340,7 @@ npcs:
         type: npc
         nature: Firstborn
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 145
@@ -364,6 +374,7 @@ npcs:
         type: npc
         nature: Firstborn
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 146
@@ -411,6 +422,7 @@ npcs:
         type: npc
         nature: Animal
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 147
@@ -442,6 +454,7 @@ npcs:
         type: npc
         nature: Animal
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 148
@@ -473,6 +486,7 @@ npcs:
         type: npc
         nature: Animal
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 148
@@ -502,6 +516,7 @@ npcs:
         type: npc
         nature: Animal
         rank: 1
+        challenge_rank: troublesome
         _source:
           <<: *Source
           page: 149
@@ -528,6 +543,7 @@ npcs:
         type: npc
         nature: Animal
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 150
@@ -569,6 +585,7 @@ npcs:
         type: npc
         nature: Beast
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 151
@@ -598,6 +615,7 @@ npcs:
         type: npc
         nature: Beast
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 152
@@ -628,6 +646,7 @@ npcs:
         type: npc
         nature: Beast
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 153
@@ -655,6 +674,7 @@ npcs:
         type: npc
         nature: Beast
         rank: 5
+        challenge_rank: epic
         _source:
           <<: *Source
           page: 154
@@ -686,6 +706,7 @@ npcs:
         type: npc
         nature: Beast
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 155
@@ -715,6 +736,7 @@ npcs:
         type: npc
         nature: Beast
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 156
@@ -763,6 +785,7 @@ npcs:
         type: npc
         nature: Horror
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 157
@@ -796,6 +819,7 @@ npcs:
         type: npc
         nature: Horror
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 158
@@ -824,6 +848,7 @@ npcs:
         type: npc
         nature: Horror
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 158
@@ -854,6 +879,7 @@ npcs:
         type: npc
         nature: Horror
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 159
@@ -893,6 +919,7 @@ npcs:
         type: npc
         nature: Horror
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 160
@@ -924,6 +951,7 @@ npcs:
         type: npc
         nature: Horror
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 161
@@ -959,6 +987,7 @@ npcs:
         type: npc
         nature: Horror
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 162

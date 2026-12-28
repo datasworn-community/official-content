@@ -1,0 +1,11 @@
+_id: lodestar
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: classic
+rules:
+  tracks:
+    scene_challenge:
+      label: scene challenge
+      track_kind: hybrid
+      clock:
+        segment_options: [4]

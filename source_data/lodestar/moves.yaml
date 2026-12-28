@@ -281,6 +281,7 @@ moves:
         name: Finish the Scene
         roll_type: progress_roll
         type: move
+        track_type: scene_challenge
         tracks:
           category: Scene Challenge
         trigger:

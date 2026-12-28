@@ -339,6 +339,7 @@ moves:
         name: Reach Your Destination
         type: move
         roll_type: progress_roll
+        track_type: journey
         tracks:
           category: Journey
         trigger:
@@ -841,6 +842,7 @@ moves:
         name: End the Fight
         type: move
         roll_type: progress_roll
+        track_type: combat
         tracks:
           category: Combat
         trigger:
@@ -1268,6 +1270,7 @@ moves:
           <<: *Source
           page: 101
         roll_type: progress_roll
+        track_type: vow
         tracks:
           category: Vow
         trigger:

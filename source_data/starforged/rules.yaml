@@ -86,21 +86,83 @@ rules:
     quests_legacy:
       label: quests
       description: Swear vows and do what you must to see them fulfilled.
+      progress:
+        experience_per_box: 2
+        rollover:
+          experience_per_box: 1
       tags:
         starforged:
           legacy_track_xp: true
     bonds_legacy:
       label: bonds
       description: Create connections and build relationships.
+      progress:
+        experience_per_box: 2
+        rollover:
+          experience_per_box: 1
       tags:
         starforged:
           legacy_track_xp: true
     discoveries_legacy:
       label: discoveries
       description: Explore the Forge and unlock its mysteries.
+      progress:
+        experience_per_box: 2
+        rollover:
+          experience_per_box: 1
       tags:
         starforged:
           legacy_track_xp: true
+  tracks:
+    vow:
+      label: vow
+      track_kind: progress
+    expedition:
+      label: expedition
+      track_kind: progress
+    connection:
+      label: connection
+      track_kind: progress
+    combat:
+      label: combat
+      track_kind: progress
+    scene_challenge:
+      label: scene challenge
+      track_kind: hybrid
+      clock:
+        segment_options: [4]
+    clock:
+      label: clock
+      track_kind: clock
+      clock:
+        segment_options: [4, 6, 8, 10]
+  position:
+    label: position
+    states:
+      reactive:
+        label: in a bad spot
+      proactive:
+        label: in control
+    order:
+      - reactive
+      - proactive
+  momentum: {}
+  challenge_ranks:
+    troublesome:
+      label: troublesome
+      progress_ticks: 12
+    dangerous:
+      label: dangerous
+      progress_ticks: 8
+    formidable:
+      label: formidable
+      progress_ticks: 4
+    extreme:
+      label: extreme
+      progress_ticks: 2
+    epic:
+      label: epic
+      progress_ticks: 1
   stats:
     edge:
       label: edge

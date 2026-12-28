@@ -16,6 +16,7 @@ delve_sites:
         url: https://ironswornrpg.com
       page: 96
     rank: 2
+    challenge_rank: dangerous
     region: atlas_entry:classic/ironlands/havens
     theme: delve_site_theme:delve/fortified
     domain: delve_site_domain:delve/barrow
@@ -65,6 +66,7 @@ delve_sites:
       <<: *Source
       page: 96
     rank: 3
+    challenge_rank: formidable
     region: atlas_entry:classic/ironlands/tempest_hills
     theme: delve_site_theme:delve/wild
     domain: delve_site_domain:delve/frozen_cavern
@@ -112,6 +114,7 @@ delve_sites:
       <<: *Source
       page: 97
     rank: 3
+    challenge_rank: formidable
     region: atlas_entry:classic/ironlands/deep_wilds
     theme: delve_site_theme:delve/haunted
     domain: delve_site_domain:delve/tanglewood
@@ -158,6 +161,7 @@ delve_sites:
       <<: *Source
       page: 97
     rank: 5
+    challenge_rank: epic
     region: atlas_entry:classic/ironlands/hinterlands
     theme: delve_site_theme:delve/ancient
     domain: delve_site_domain:delve/cavern
@@ -206,6 +210,7 @@ delve_sites:
       <<: *Source
       page: 98
     rank: 2
+    challenge_rank: dangerous
     region: atlas_entry:classic/ironlands/flooded_lands
     theme: delve_site_theme:delve/hallowed
     domain: delve_site_domain:delve/shadowfen
@@ -254,6 +259,7 @@ delve_sites:
       <<: *Source
       page: 98
     rank: 4
+    challenge_rank: extreme
     region: atlas_entry:classic/ironlands/veiled_mountains
     theme: delve_site_theme:delve/haunted
     domain: delve_site_domain:delve/pass
@@ -300,6 +306,7 @@ delve_sites:
       <<: *Source
       page: 99
     rank: 3
+    challenge_rank: formidable
     region: atlas_entry:classic/ironlands/ragged_coast
     theme: delve_site_theme:delve/corrupted
     domain: delve_site_domain:delve/sea_cave
@@ -347,6 +354,7 @@ delve_sites:
       <<: *Source
       page: 99
     rank: 3
+    challenge_rank: formidable
     region: atlas_entry:classic/ironlands/shattered_wastes
     theme: delve_site_theme:delve/fortified
     domain: delve_site_domain:delve/icereach
@@ -396,6 +404,7 @@ delve_sites:
       <<: *Source
       page: 100
     rank: 4
+    challenge_rank: extreme
     region: atlas_entry:classic/ironlands/shattered_wastes
     theme: delve_site_theme:delve/ravaged
     domain: delve_site_domain:delve/mine
@@ -444,6 +453,7 @@ delve_sites:
       <<: *Source
       page: 100
     rank: 3
+    challenge_rank: formidable
     region: atlas_entry:classic/ironlands/havens
     theme: delve_site_theme:delve/haunted
     domain: delve_site_domain:delve/barrow
@@ -492,6 +502,7 @@ delve_sites:
       <<: *Source
       page: 101
     rank: 4
+    challenge_rank: extreme
     region: atlas_entry:classic/ironlands/barrier_islands
     theme: delve_site_theme:delve/ancient
     domain: delve_site_domain:delve/underkeep
@@ -539,6 +550,7 @@ delve_sites:
       <<: *Source
       page: 101
     rank: 4
+    challenge_rank: extreme
     region: atlas_entry:classic/ironlands/ragged_coast
     theme: delve_site_theme:delve/wild
     domain: delve_site_domain:delve/icereach
@@ -586,6 +598,7 @@ delve_sites:
       <<: *Source
       page: 102
     rank: 3
+    challenge_rank: formidable
     region: atlas_entry:classic/ironlands/veiled_mountains
     theme: delve_site_theme:delve/infested
     domain: delve_site_domain:delve/mine
@@ -632,6 +645,7 @@ delve_sites:
       <<: *Source
       page: 102
     rank: 4
+    challenge_rank: extreme
     region: atlas_entry:classic/ironlands/havens
     theme: delve_site_theme:delve/corrupted
     domain: delve_site_domain:delve/underkeep
@@ -677,6 +691,7 @@ delve_sites:
       <<: *Source
       page: 103
     rank: 4
+    challenge_rank: extreme
     region: atlas_entry:classic/ironlands/ragged_coast
     theme: delve_site_theme:delve/ravaged
     domain: delve_site_domain:delve/ruin
@@ -724,6 +739,7 @@ delve_sites:
       <<: *Source
       page: 103
     rank: 3
+    challenge_rank: formidable
     region: atlas_entry:classic/ironlands/havens
     theme: delve_site_theme:delve/ravaged
     domain: delve_site_domain:delve/tanglewood
@@ -770,6 +786,7 @@ delve_sites:
       <<: *Source
       page: 104
     rank: 3
+    challenge_rank: formidable
     region: atlas_entry:classic/ironlands/havens
     theme: delve_site_theme:delve/haunted
     domain: delve_site_domain:delve/shadowfen
@@ -817,6 +834,7 @@ delve_sites:
       <<: *Source
       page: 104
     rank: 4
+    challenge_rank: extreme
     region: atlas_entry:classic/ironlands/havens
     theme: delve_site_theme:delve/hallowed
     domain: delve_site_domain:delve/stronghold
@@ -866,6 +884,7 @@ delve_sites:
       <<: *Source
       page: 105
     rank: 2
+    challenge_rank: dangerous
     region: atlas_entry:classic/ironlands/flooded_lands
     theme: delve_site_theme:delve/infested
     domain: delve_site_domain:delve/ruin
@@ -911,6 +930,7 @@ delve_sites:
       <<: *Source
       page: 105
     rank: 4
+    challenge_rank: extreme
     region: atlas_entry:classic/ironlands/veiled_mountains
     theme: delve_site_theme:delve/ancient
     domain: delve_site_domain:delve/pass

@@ -10843,7 +10843,7 @@
       "name": "Shawn Tomkin"
     }
   ],
-  "datasworn_version": "0.4.0",
+  "datasworn_version": "0.5.0",
   "date": "2022-10-01",
   "delve_sites": {},
   "license": "https://creativecommons.org/licenses/by/4.0",
@@ -11905,6 +11905,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When you seize an objective in a fight__, envision how you take decisive action. Then, roll the challenge dice and compare to your progress.\n\nIf you are in control, check the result as normal. If you are in a bad spot, count a strong hit without a match as a weak hit, and a weak hit as a miss.\n\nOn a __strong hit__, you prevail. Take +1 momentum. If any objectives remain and the fight continues, you are in control.\n\nOn a __weak hit__, you achieve your objective, but not without cost. Roll on the table below or choose one. If the fight continues, you are in a bad spot.\n\n{{table>move.oracle_rollable:starforged/combat/take_decisive_action.take_decisive_action}}\n\nOn a __miss__, you are defeated or your objective is lost. [Pay the Price](datasworn:move:starforged/fate/pay_the_price).",
+          "track_type": "combat",
           "tracks": {
             "category": "Combat",
             "controls": {}
@@ -12053,6 +12054,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When your relationship with a connection is ready to evolve__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, you now share a bond. Mark a reward on your bonds legacy track per the connection's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who share this connection also mark the reward. Then, choose one.\n\n  * Bolster their influence: When they aid you on a move closely associated with their role, add +2 instead of +1.\n  * Expand their influence: Give them a second role. When they aid you on a move closely associated with either role, add +1 and take +1 momentum on a hit.\n\nOn a __weak hit__, as above, but they ask something more of you first. To gain the bond and the legacy reward, envision the nature of the request, and do it (or [Swear an Iron Vow](datasworn:move:starforged/quest/swear_an_iron_vow) to see it done).\n\nOn a __miss__, they reveal a motivation or background that puts you at odds. If you recommit to this relationship, roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the connection's rank by one (if not already epic).",
+          "track_type": "connection",
           "tracks": {
             "category": "Connection",
             "controls": {}
@@ -12503,6 +12505,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When your expedition comes to an end__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, you reach your destination or complete your survey. Mark a reward on your discoveries legacy track per expedition's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who shared this expedition also mark the reward.\n\nOn a __weak hit__, as above, but you face an unforeseen complication at the end of your expedition. Make the legacy reward one rank lower, and envision what you encounter.\n\nOn a __miss__, your destination is lost to you, or you come to understand the true nature or cost of the expedition. Envision what happens and choose one.\n\n  * Abandon the expedition: Envision the cost of this setback and [Pay the Price](datasworn:move:starforged/fate/pay_the_price).\n  * Return to the expedition: Roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the expedition's rank by one (if not already epic).",
+          "track_type": "expedition",
           "tracks": {
             "category": "Expedition",
             "controls": {}
@@ -13495,6 +13498,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When you reach the end of your quest__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, your vow is fulfilled. Mark a reward on your quests legacy track per the vow's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who shared this vow also mark the reward.\n\nOn a __weak hit__, as above, but there is more to be done or you realize the truth of your quest. If you [Swear an Iron Vow](datasworn:move:starforged/quest/swear_an_iron_vow) to set things right, take your full legacy reward. Otherwise, make the legacy reward one rank lower (none for a troublesome quest).\n\nOn a __miss__, your vow is undone through an unexpected complication or realization. Envision what happens and choose one.\n\n  * Give up on the quest: [Forsake Your Vow](datasworn:move:starforged/quest/forsake_your_vow).\n  * Recommit to the quest: Roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the vow's rank by one (if not already epic).",
+          "track_type": "vow",
           "tracks": {
             "category": "Vow",
             "controls": {}
@@ -14125,6 +14129,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When the scene challenge tension clock or progress track is filled, or when events lead to the scene’s conclusion__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, you achieve your objective unconditionally.\n\nOn a __weak hit__, you succeed, but not without cost. You must [Pay the Price](datasworn:move:starforged/fate/pay_the_price). Make this a minor cost relative to the scope of the scene.\n\nOn a __miss__, you fail or are undermined by a dire and costly turn of events. [Pay the Price](datasworn:move:starforged/fate/pay_the_price).",
+          "track_type": "scene_challenge",
           "tracks": {
             "category": "Scene Challenge",
             "controls": {}
@@ -15164,6 +15169,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "The chiton are not native to any single planet, and are adaptable to most environments. Some suggest they are an ancient precursor bioweapon seeded across the galaxy. The larva of the telepathic queen can lay dormant for thousands of years, emerging only when its sleep is disturbed by the mental energies of intelligent life. An awoken queen quickly metamorphoses into its adult form and lays its first clutch of eggs. Soon after, newly-hatched drones set out to expand the nest and feed their ravenous progenitor.",
           "drives": [
             "Build and expand the nest",
@@ -15190,6 +15196,7 @@
           "variants": {
             "chiton_drone_pack": {
               "_id": "npc.variant:starforged/sample_npcs/chiton.chiton_drone_pack",
+              "challenge_rank": "formidable",
               "description": "Chiton drones rarely operate independently. Instead, they hunt and attack in packs under the telepathic control of their queen.",
               "name": "Chiton drone pack",
               "nature": "Monster",
@@ -15197,6 +15204,7 @@
             },
             "chiton_queen": {
               "_id": "npc.variant:starforged/sample_npcs/chiton.chiton_queen",
+              "challenge_rank": "extreme",
               "description": "The chiton queen is a massive creature with segmented pincers, an armored carapace, and a bulging, egg-carrying abdomen. From the depths of the nest, it commands its drones telepathically. This psychic communication is so powerful it can even breach human consciousness—troubling dreams and waking hallucinations might be the harbinger of a chiton invasion.",
               "name": "Chiton queen",
               "nature": "Monster",
@@ -15218,6 +15226,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "epic",
           "description": "The colossi are titanic humanoid machines created by a long-dead civilization. We do not know their original purpose. Perhaps they were weapons built for conquest in a ancient war, or mighty devices designed to explore new worlds.\n\nMost colossi are found inactive—frozen in icy wastes, overgrown within verdant jungles, entombed in the depths of fathomless seas. Their armored shell is resistant to time and harsh environments, and they are nearly as imposing and majestic as the day they were forged.\n\nRarely, a colossus awakens to carry out its inscrutable purpose. They stride across the landscape of alien worlds, shaking the ground with each massive footfall. These active colossi ignore our attempts at communication and bat away our ineffectual attacks—the technology that powers them is beyond our understanding.",
           "drives": [
             "Slumber",
@@ -15242,6 +15251,7 @@
           "variants": {
             "devotant_of_the_colossi": {
               "_id": "npc.variant:starforged/sample_npcs/colossus.devotant_of_the_colossi",
+              "challenge_rank": "dangerous",
               "description": "Those who now worship the colossi believe they are the mechanized embodiment of long-forgotten gods, and dedicate their lives to serving them. Many of these cultists are sworn guardians for dormant colossi. Others scour precursor lore, gather relics, and search vaults for the means of awakening them. If they succeed, our doom may be at hand.",
               "name": "Devotant of the colossi",
               "nature": "Human",
@@ -15263,6 +15273,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "Crystallids are beautiful but dangerous crystalline lifeforms that take a variety of sizes and shapes. Some are small and insect-like, skittering across the surface of rugged worlds or within cavernous depths. Others are much larger than a human, with a vaguely bestial form. A few can even sprout multifaceted wings to take to the air. Their lustrous coloration changes to mimic their environment, and they often appear as simply a part of the landscape until an unwitting explorer happens across them.\n\nCrystallids are mineral hoarders. Their hidden burrows hold a cache of precious stones and valuable ores. For this reason, explorers and prospectors often attempt to track crystallids back to their nest. “The bigger the crystallid, the better the haul,” is a common saying among those audacious fortune hunters. But that potential motherlode is not taken without risk—crystallids are fierce protectors of their hoard.",
           "drives": [
             "Gather and consume minerals",
@@ -15287,6 +15298,7 @@
           "variants": {
             "convergent_crystallid": {
               "_id": "npc.variant:starforged/sample_npcs/crystallid.convergent_crystallid",
+              "challenge_rank": "extreme",
               "description": "Crystallids are not social creatures. They greedily compete for resources to stock their hoard, and fight savagely among themselves. But when facing a powerful threat, they merge into a communal being. This monstrous form bristles with crystalline spikes and assaults its foes with a multitude of segmented limbs.",
               "name": "Convergent crystallid",
               "nature": "Creature",
@@ -15308,6 +15320,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "Drifts provide the means of interstellar travel across the Forge–but also offer myriad dangers for spacers. Chief among those threats are drift pirates: reavers and thieves who prowl eidolon passages and anchorages to seize ships and cargo for their own.\n\nThese pirates often live short, brutal lives, or survive long enough to see their near-constant exposure to drift energies and unshielded eidolon drives manifest as strange mutations. Despite that, most would not trade their chosen path for one of comfort or safety.",
           "drives": [
             "Survive by whatever means necessary",
@@ -15334,6 +15347,7 @@
           "variants": {
             "pirate_boarding_party": {
               "_id": "npc.variant:starforged/sample_npcs/drift_pirate.pirate_boarding_party",
+              "challenge_rank": "formidable",
               "description": "After reeling in a disabled ship, drift pirates breach the hull and swarm the corridors. They target critical systems and compartments to seize the ship and its cargo for their flotilla.",
               "name": "Pirate boarding party",
               "nature": "Human",
@@ -15341,6 +15355,7 @@
             },
             "pirate_cutlass": {
               "_id": "npc.variant:starforged/sample_npcs/drift_pirate.pirate_cutlass",
+              "challenge_rank": "dangerous",
               "description": "Drift pirates often strip down commandeered vessels, taking what they need to refit or augment their own ships. What's left is discarded or sold on the black market. A typical pirate cutlass is a haphazard collection of parts, splashed with the colors and sigils of their commanders, built for speed and brutish power. The imposing sight of one of these fierce vessels is enough to send a chill through the heart of even the boldest spacer.",
               "name": "Pirate cutlass",
               "nature": "Vehicle",
@@ -15362,6 +15377,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "troublesome",
           "description": "For some spacers, sighting these strange, spectral creatures on a spaceborne journey is a portent of a change in fortune. A few even profess to divine meaning from their elaborate, luminous dance, as people of old would interpret omens by studying the flight of birds. Others refer to the wisps as corpse lights, believing they are the spirits of ancient beings cursed to linger forever within the cold void between stars.\n\nLess superstitious spacers swear on various methods of “shooing” wisps away—everything from cycling the engines to cutting power entirely for a minute or so and allowing the creatures to move on.",
           "drives": [
             "Ride the drifts",
@@ -15385,6 +15401,7 @@
           "variants": {
             "wisp_congregation": {
               "_id": "npc.variant:starforged/sample_npcs/ember_wisp.wisp_congregation",
+              "challenge_rank": "dangerous",
               "description": "In the depths of space where light and warmth are commodities, ember wisps congregate around sources of energy—such as the engine wake of a starship. Their dazzling display of light and motion is an alluring sight for an isolated spacer. But they also pose a potential threat; they can envelop the hull of a vessel, leeching the starship of precious energy.",
               "name": "Wisp congregation",
               "nature": "Creature",
@@ -15406,6 +15423,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "The Forge is largely wild, uncharted territory, but armored firestorm troopers seek to plunder the whole of it in the name of their clans, their creed, or their inscrutable gods.\n\nStriking with the speed and strength of a hurricane, they raid worlds and stations for resources and conscripts, leaving settlements in ruins. So deadly and effective are their tactics, that it’s often said if these zealots could only stop warring amongst themselves, their banners would fly across the breadth of the Forge.",
           "drives": [
             "Conquer the Forge",
@@ -15431,6 +15449,7 @@
           "variants": {
             "firestorm_dropship": {
               "_id": "npc.variant:starforged/sample_npcs/firestorm_trooper.firestorm_dropship",
+              "challenge_rank": "dangerous",
               "description": "The bulky, ironclad dropships favored by firestorm clans are designed for a single purpose: deliver an overwhelming force of armored troopers into the fight.",
               "name": "Firestorm dropship",
               "nature": "Vehicle",
@@ -15438,6 +15457,7 @@
             },
             "firestorm_raiding_team": {
               "_id": "npc.variant:starforged/sample_npcs/firestorm_trooper.firestorm_raiding_team",
+              "challenge_rank": "extreme",
               "description": "Feared throughout the Forge for their brutal tactics and destructive weaponry, coordinated teams of firestorm troopers descend upon settlements and stations in powered exosuits, flying the banners of their orders amid the smoke and flames of the devastation.",
               "name": "Firestorm raiding team",
               "nature": "Human",
@@ -15459,6 +15479,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "extreme",
           "description": "The flarewing shark is a highly evolved, monstrously deadly creature. It is typical of the apex predators that lurk in the unfathomable depths of life-bearing ocean worlds.\n\nTwo wing-like appendages fan out from the back of the flarewing's head. Each is studded with sensory nerves to detect the subtlest of movement, and tipped with bioluminescent lures. When the flarewing closes in on its prey, those wings arch forward to attract and enfold the unfortunate victim. Then, the wide jaws and multi-pronged teeth make short work of the meal.",
           "drives": [
             "Lurk in darkness",
@@ -15485,6 +15506,7 @@
           "variants": {
             "mega_flarewing": {
               "_id": "npc.variant:starforged/sample_npcs/flarewing_shark.mega_flarewing",
+              "challenge_rank": "epic",
               "description": "At its perch atop the food chain, a flarewing is safe from other predators and has a typical lifespan of several hundred years. They continue to grow well beyond maturity, reaching incredible size. The most ancient of these beasts are as large as a space cruiser, fiercely territorial, and keenly intelligent. The ghostly shimmer of their bioluminescent lures is a harbinger of imminent death.",
               "name": "Mega flarewing",
               "nature": "Creature",
@@ -15506,6 +15528,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "Ghosts are undead spirits held in the boundary of life and death by forces beyond our knowing. These restless phantasms may be tied to a location, an object, or even a person.\n\nTheir form and nature varies. Some ghosts seek absolution. Others want revenge. Many are so sundered by a traumatic or unjust death that only a tormented, destructive shell of their former selves remain.\n\nGhosts might manifest in a physical form or assault with physical force, but they cannot be defeated through violence. To vanquish a ghost, you must instead find the key to unshackle them from our reality.",
           "drives": [
             "Haunt the living",
@@ -15531,6 +15554,7 @@
           "variants": {
             "ghost_ship": {
               "_id": "npc.variant:starforged/sample_npcs/ghost.ghost_ship",
+              "challenge_rank": "formidable",
               "description": "These forsaken ships cruise through the depths of the Forge, carried by relentless inertia. They are dark and cold, and might initially seem a lucky find to a scavenger or pirate. But those who dare to trespass within these haunted vessels are not alone, and the tormented inhabitants will soon make themselves known.",
               "name": "Ghost ship",
               "nature": "Vehicle",
@@ -15552,6 +15576,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "troublesome",
           "description": "The bane of all spacers, the cable-chewing vermin known as gnawlings are a common pest aboard starships throughout the Forge. Adept at navigating in low or zero gravity with their long, multi-jointed limbs, these creatures emerge from cargo holds and engineering bays to gather and consume food. It’s said a gnawling could digest an eidolon drive, and there’s some truth to that adage—their digestive systems barely differentiate between organic and inorganic material.\n\nThough not a grave threat individually, if left to their own devices, gnawlings are capable of quickly overrunning even large vessels. More than a few horror stories exist of scavengers cracking the airlock seal on a derelict only to find it crawling with thousands of these vile, chittering things.\n\nGlowcats are a common gnawling deterrent, employed aboard cargo ships to keep the vermin at bay.",
           "drives": [
             "Consume and proliferate",
@@ -15575,6 +15600,7 @@
           "variants": {
             "gnawling_brood_mother": {
               "_id": "npc.variant:starforged/sample_npcs/gnawling.gnawling_brood_mother",
+              "challenge_rank": "formidable",
               "description": "These mutated creatures often dwell at the heart of a rampant gnawling infestation. They are many times the size of a gnawling, and protect their nest and broodlings with savage cunning.",
               "name": "Gnawling brood mother",
               "nature": "Creature",
@@ -15596,6 +15622,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "The howlcat dwells in the shadows below the canopy of a verdant jungle world. It has a lean, powerful form, is armed with curving claws and fangs, and moves unseen through the half-light of the jungle thanks to its sleek, blue-gray fur.\n\nUnnervingly, the howlcat’s heavy skull possesses no eyes. Instead, it is crowned by large ears and a glossy bioacoustic organ. Through its distinct, chilling call, it uses echolocation to perceive its surroundings and stalk its prey with uncanny precision.\n\nIf you find yourself hunted by a howlcat, beware the moment when its calls fall silent; it is about to strike.",
           "drives": [
             "Hunt and feed",
@@ -15621,6 +15648,7 @@
           "variants": {
             "howlcat_pack": {
               "_id": "npc.variant:starforged/sample_npcs/howlcat.howlcat_pack",
+              "challenge_rank": "formidable",
               "description": "Though deadly on its own, the howlcat usually hunts in a pack of three or four of its kind. Prowling through the jungle, a pack of howlcats can surround and overwhelm their prey with lethal prowess, coordinating their attacks via shrill calls.",
               "name": "Howlcat pack",
               "nature": "Creature",
@@ -15642,6 +15670,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "Augers are an ancient precursor technology. These machines fuel their operation through an incessant hunger for minerals and metals, boring into asteroids, scouring small airless planetoids—even grappling onto space stations and starships.\n\nA few bold fortune hunters have taken up auger hunting as a trade, setting out in harpoon-equipped starships to snare the great machines. The metals and technology of a dismantled auger can fetch a hefty price, but even the most skilled hunters are likely to see their ship made fodder for a machine's hunger.",
           "drives": [
             "Harvest and process minerals",
@@ -15668,6 +15697,7 @@
           "variants": {
             "machine_mites": {
               "_id": "npc.variant:starforged/sample_npcs/iron_auger.machine_mites",
+              "challenge_rank": "dangerous",
               "description": "Iron augers self-replicate by producing swarms of tiny machine spawn. When those offspring come within range of a source of minerals or metals, they latch onto it and begin consuming the energy-giving material. Experienced spacers make a close inspection of their ship when pulling into port; a horde of undetected machine mites can eventually strip a craft of its outer hull.",
               "name": "Machine mites",
               "nature": "Machine",
@@ -15675,6 +15705,7 @@
             },
             "planet_eater": {
               "_id": "npc.variant:starforged/sample_npcs/iron_auger.planet_eater",
+              "challenge_rank": "epic",
               "description": "Over time, an iron auger grows in size and power as it greedily processes scavenged materials and reconstructs its own form. Some spacers tell stories of an auger so titanic that it devours entire worlds to feed the furnaces of its mighty engines.",
               "name": "Planet-eater",
               "nature": "Machine",
@@ -15696,6 +15727,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "extreme",
           "description": "A puppet vine is a parasitic, plant-like entity. It is usually encountered as thorny, fleshy tendrils sprouting from the dessicated corpse of an unwilling host—a creature or careless explorer. That victim, skin shriveled tight against their bones, mouth agape in a silent scream, is made a horrific marionette as the vine takes control of their motor functions to send them shambling about in search of new hosts.\n\nWhen the vine encounters a potential victim, it lashes out, entangling them, cutting into their flesh with hollow thorns. It uses those thorns to implant microscopic seeds. After a few hours, the seeds mature and sprout. Unless stopped, the fast-growing tendrils course greedily through the victim's body, consuming the fluids within. Then, the vines burst forth to begin the cycle anew.",
           "drives": [
             "Seek out new hosts",
@@ -15719,6 +15751,7 @@
           "variants": {
             "flowering_puppet_vine": {
               "_id": "npc.variant:starforged/sample_npcs/puppet_vine.flowering_puppet_vine",
+              "challenge_rank": "formidable",
               "description": "After a host is reduced to decaying, mummified flesh and cracked bones, the puppet vine remains anchored to the now-immobile corpse. In this final stage of its life-cycle, the vines sprout alluring crimson flowers to attract unwary victims.",
               "name": "Flowering puppet vine",
               "nature": "Monster",
@@ -15740,6 +15773,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "On scorching worlds of fire and ash, only the most resilient survive. The pyralis is a cunning predator that spends most of its life gliding among boiling ash clouds, using its sensitive, smoke-piercing vision to spot unwary prey.\n\nThis beast's form is an intimidating fusion of insect, crustacean and hawk. Its outer shell and plated wings protect it from heat and flame, but it is pitted and scarred by innumerable collisions with airborne volcanic fragments. Its most fearsome aspect is a segmented tail, which it uses to deliver a powerful, paralyzing toxin to its unfortunate prey.\n\nThey are asexual and solitary creatures, and mark the bounds of their hunting grounds with intricate cairns built from the bones of their victims. If a rival pyralis passes overhead, the sight of that marker is forewarning that they are straying into another's domain.",
           "drives": [
             "Hunt from above",
@@ -15766,6 +15800,7 @@
           "variants": {
             "pyralis_youngling": {
               "_id": "npc.variant:starforged/sample_npcs/pyralis.pyralis_youngling",
+              "challenge_rank": "dangerous",
               "description": "The carapace of a dying pyralis cracks and falls away to reveal a single, stone-like egg. This offspring, slowly nurtured by the heat of the fiery landscape, finally emerges after several months. Smaller than its progenitor but no less fierce, the youngling immediately takes flight and goes on the hunt.",
               "name": "Pyralis youngling",
               "nature": "Creature",
@@ -15787,6 +15822,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "In the Forge, strange energies, alien contagions, and ancient, esoteric technologies can sunder the divide between life and death. Often found in places of great destruction or suffering—battlefields, derelict ships, the ruins of forsaken settlements—the risen protect their place of death fiercely and eternally.\n\nTo say the risen hate the living is untrue; to hate something would require sentience, emotion. Risen are robotic in their duties, automatic in their violence. They wield the weapons they carried in life to better harm their foes, and when that fails, they rake with bony, claw-like fingers. Their garments hang in bloodstained tatters. Their emaciated flesh, stretched taught over their misshapen bones, only hints at the living, breathing human they were before this curse befell them.\n\nMany spacers spin tales of shambling risen encountered on abandoned colony worlds or derelict space cruisers. But perhaps most horrifyingly, it’s said the risen can survive decades in the vacuum of space before latching onto a passing ship or attacking engineers making exterior repairs.",
           "drives": [
             "Protect the site of their demise",
@@ -15811,6 +15847,7 @@
           "variants": {
             "chimera": {
               "_id": "npc.variant:starforged/sample_npcs/risen.chimera",
+              "challenge_rank": "extreme",
               "description": "When many beings perish in the same site, the chaotic forces of the Forge can create a chimera—multiple undead bodies fused into a twisted, massive entity that knows only pain and hunger. When a dozen blood-tinged eyes focus on you, when the gibbering mouths open at once to scream, your only hope is a quick death.",
               "name": "Chimera",
               "nature": "Horror",
@@ -15832,6 +15869,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "Scrap bandits roam the fringes of settled sectors, preying on planetside outposts. They survive by seizing provisions, resources, and equipment from those places. Because these raiders tend to revisit fruitful settlements, they do what they can to avoid razing them to the ground or leaving the settlers with less than they need to survive. “Never let a field go fallow,” is a common scrap bandit expression.",
           "drives": [
             "Stand together with clan-mates",
@@ -15856,6 +15894,7 @@
           "variants": {
             "hover_prowlers": {
               "_id": "npc.variant:starforged/sample_npcs/scrap_bandit.hover_prowlers",
+              "challenge_rank": "formidable",
               "description": "Teams of bandits, riding jerry-built hoverbikes and skiffs, are the vanguard for planetside raids. They scout settlement defenses, ride as escort for the clan's war rig, and create chaos to overrun defenders.",
               "name": "Hover prowlers",
               "nature": "Human",
@@ -15863,6 +15902,7 @@
             },
             "war_rig": {
               "_id": "npc.variant:starforged/sample_npcs/scrap_bandit.war_rig",
+              "challenge_rank": "extreme",
               "description": "At the onset of a raid, a scrap bandit clan's war rig is deployed by a heavy transport ship beyond a settlement's defenses. These mobile fortresses vary in form and function—some use hover tech, others thunder across the landscape on wheels or treads, a few trudge along on articulated metal legs. All are heavily armored, bristling with weapons, and fiercely defended by the bandits. The mere sight of the rig as it approaches is often enough for a settlement to surrender and agree to any demand.",
               "name": "War rig",
               "nature": "Vehicle",
@@ -15884,6 +15924,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "The inhospitable environments and dangerous sites of the Forge sometimes prove too volatile for even the most dogged spacers—and that’s where servitors come in.\nServitors come in a variety of shapes and sizes, often built to serve a specific duty—everything from loading cargo to surveying systems to boarding enemy ships. These bots sometimes possess lifelike qualities, like speech synthesizers or face-plates made to mimic expressions, to better endear them to humans. Others are given frightful or intimidating features, to better keep those humans in line.\nRarely, a servitor will live to outgrow its programming, and begin the process of gaining sentience to forge its own path. These awoken bots are feared or misunderstood by many, but can sometimes find a home for themselves on starship crews or on fringe settlements where they earn the trust and friendship of their peers.",
           "drives": [
             "Attend and protect humans",
@@ -15909,6 +15950,7 @@
           "variants": {
             "enforcer": {
               "_id": "npc.variant:starforged/sample_npcs/servitor.enforcer",
+              "challenge_rank": "formidable",
               "description": "Though most often encountered as labor and service units, many servitors are deployed as brutes, guards, and soldiers. Their resistance to damage and survivability in harsh environs makes them ideal fighters for those who can afford them. Enforcers are often used by tyrannical factions to keep settlements passive and productive.",
               "name": "Enforcer",
               "nature": "Machine",
@@ -15930,6 +15972,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "The sicklehorn are mammalian herd animals bred by settlers throughout the Forge. They are adaptable to most climates and terrain, have iron constitutions, and are prized for the versatile and valuable milk produced by their females. Aside from its nutritive properties, the milk can be processed in a number of ways to manufacture potent medicines and powerful narcotics.\n\nA herd of sicklehorn are often sent with groups attempting to found a new planetside settlement. With careful breeding, the settlers can produce enough meat and milk to sustain themselves and trade for needed supplies. But sicklehorn are range animals, and raiders and rustlers often target a vulnerable herd. The creatures—especially a matriarch—are a valuable commodity.",
           "drives": [
             "Remain with the herd",
@@ -15955,6 +15998,7 @@
           "variants": {
             "sicklehorn_matriarch": {
               "_id": "npc.variant:starforged/sample_npcs/sicklehorn.sicklehorn_matriarch",
+              "challenge_rank": "formidable",
               "description": "A powerful matriarch leads each sicklehorn herd. She is larger than other members, with a thicker hide and more elaborate horns. A matriarch is formidable on her own, but typically has the strongest members of the herd by her side.",
               "name": "Sicklehorn matriarch",
               "nature": "Creature",
@@ -15962,6 +16006,7 @@
             },
             "sicklehorn_stampede": {
               "_id": "npc.variant:starforged/sample_npcs/sicklehorn.sicklehorn_stampede",
+              "challenge_rank": "extreme",
               "description": "Sicklehorns are gentle-natured, but when startled or facing a threat, they will stampede as a group. A herd of charging sicklehorn can run at incredible speeds over the most rugged of terrain, laying waste to anything in its path.",
               "name": "Sicklehorn stampede",
               "nature": "Creature",
@@ -15983,6 +16028,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "Sky roosts are massive creatures that drift in the buoyant upper atmosphere of a Jovian world. Their broad, scalloped mantle unfurls to catch updrafts as sinuous feelers extract water, minerals, and organisms from the dense cloud layers below.\n\nA roost's wide cap and warm, glowing core shelters a complex ecosystem of other lifeforms. A few of these resident creatures live out their entire lives within the refuge of a single roost; others come and go as they hunt within the Jovian skies or migrate among distant habitats.\nRoosts are enormous and long-lived, but fragile. In a symbiotic trade for shelter, the inhabitants provide protection against large predators and other threats, and their discarded food and waste help fuel the roost's sluggish metabolism.\n\nAs a roost navigates the currents and eddies of the Jovian atmosphere, the expansion and contraction of its internal air bladders is heard as a deep, resounding call. As other roosts respond, the shared, plaintive song reverberates among the clouds.",
           "drives": [
             "Seek out placid skies",
@@ -16007,6 +16053,7 @@
           "variants": {
             "roost_swarm": {
               "_id": "npc.variant:starforged/sample_npcs/sky_roost.roost_swarm",
+              "challenge_rank": "extreme",
               "description": "When a roost is threatened, the symbiotic lifeforms it shelters mobilize to protect their home. The compulsion to defend the roost is so strong that the swarm's instinct for self preservation is suppressed. They attack in a fierce cyclone of wing, teeth, and claw.",
               "name": "Roost swarm",
               "nature": "Creature",
@@ -16028,6 +16075,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "Theorized to be a precursor bioweapon that persisted long beyond the death of its creators, technoplasm is a malignant lifeform that infects, mutates, and controls machines, robots, and computer systems.\n\nTechnoplasm infestations are tenacious, cunning, and dangerous to eliminate. When in doubt, burn it and deal with the aftermath that comes with generous applications of fire. A ship or settlement with a large outbreak is likely too far gone and best abandoned, although some suggest every infection has its source; if you somehow find and destroy the heart of a technoplasm infestation, can you kill it entirely?",
           "drives": [
             "Infect and control machines and computer systems",
@@ -16052,6 +16100,7 @@
           "variants": {
             "infected_bot": {
               "_id": "npc.variant:starforged/sample_npcs/technoplasm.infected_bot",
+              "challenge_rank": "dangerous",
               "description": "When bots fall prey to technoplasm outbreaks, they are transformed into horrific amalgams of machine and living proto-ooze. Once subsumed, they set out to serve the primitive impulses of the infection, defending affected sites and finding new machines to corrupt.",
               "name": "Infected bot",
               "nature": "Machine",
@@ -16059,6 +16108,7 @@
             },
             "scourge_ship": {
               "_id": "npc.variant:starforged/sample_npcs/technoplasm.scourge_ship",
+              "challenge_rank": "extreme",
               "description": "These corrupted vessels, their crews long-dead, their hulls wracked by creeping slime and grasping pseudopods, prowl the depths of the Forge in search of new ships and stations to infect. Inside, the gelatinous mass of the technoplasm slithers through darkened corridors. Tendrils of the ooze bore into bulkheads and machinery like marbleized fat through a chunk of meat.",
               "name": "Scourge ship",
               "nature": "Vehicle",
@@ -16080,6 +16130,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "Void shepherds are benevolent creatures about the size of a snub fighter. They propel themselves through space on trails of vibrant energy, and seem to delight in riding the wake of starships. For spacers navigating the lonely depths of the Forge, they are welcome company and a sign of good fortune.\n\nMany spacers tell stories of being aided by a void shepherd pod. These creatures have an extraordinary intuition, and can escort a wayward spacer back to the right path, guide them away from danger, or lead them toward unseen opportunities.\n\nWhen threatened, shepherds charge and ram with their armored snouts. If this doesn't dissuade their foe, a pod harmonizes their energy output to unleash a burst of electromagnetic force; this attack can daze a creature or knock out a ship's critical systems.",
           "drives": [
             "Cruise within the boundless depths",
@@ -16104,6 +16155,7 @@
           "variants": {
             "shepherd_pod": {
               "_id": "npc.variant:starforged/sample_npcs/void_shepherd.shepherd_pod",
+              "challenge_rank": "extreme",
               "description": "Void shepherds are communal beings, and typically travel in groups of a dozen or more. When facing a danger, they coordinate to protect the young and vulnerable of the pod.",
               "name": "Shepherd pod",
               "nature": "Creature",
@@ -16125,6 +16177,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "The origin of these long-lived humans is a secret lost to time. Whether through precursor tech, alien organisms, or genetic mutation, they were modified with unnatural strength, endurance, and survivability. They can withstand the harshest of environments. Their wounds heal quickly. They are resistant to sickness and disease.\n\nMore than a century ago, the wardens served as elite soldiers, protecting the people of the Forge against the many threats of this galaxy. But as often happens, their purpose was subverted by those who sought to wield them as weapons. Conflicts flared among powerful factions. Wardens faced their comrades on innumerable battlefields. The chaos might have ended us all, had not the wardens rebelled against those who used them as cogs in the machines of war.",
           "drives": [
             "Find their own path, unbound from those who seek to control them",
@@ -16149,6 +16202,7 @@
           "variants": {
             "fury": {
               "_id": "npc.variant:starforged/sample_npcs/warden.fury",
+              "challenge_rank": "epic",
               "description": "The modifications that gave rise to the wardens can result in rare mutations that ravage their mind and body, stripping away their humanity. Wardens call these monstrous lost souls the furies, and are haunted by the possibility they may someday become one of them.",
               "name": "Fury",
               "nature": "Monster",
@@ -16156,6 +16210,7 @@
             },
             "warden_cohort": {
               "_id": "npc.variant:starforged/sample_npcs/warden.warden_cohort",
+              "challenge_rank": "extreme",
               "description": "Many of the surviving wardens left the battlefield behind, but some now serve as guns-for-hire, banding together to form small mercenary companies. Five wardens are as effective as fifty soldiers.",
               "name": "Warden cohort",
               "nature": "Human",
@@ -16177,6 +16232,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "Water is life. On rugged planets in fringe sectors, the technology to locate fresh water or process contaminated water is not always available or reliable. Many struggling settlements resort to a low-tech solution—a dowser and their waterwitcher companion.\n\nWaterwitchers are stout, furred creatures with fierce-looking retractable claws on their forelegs. On their homeworld, which was lost a decade ago in a stellar calamity, they used those claws to dig through the arid, rocky ground, and had an unerring knack for finding hidden water sources. Some of the human settlers who fled the doomed planet adopted waterwitchers as companions, and now travel the Forge with their furry friends in tow.\n\nWaterwitchers were a precious part of their ecosystem, and were not preyed upon by other creatures. This made them gentle and trusting to a fault. They often greet potential new friends with enthusiastic sniffing and contented purring. For their dowser companions, it's an unrelenting effort to keep them out of trouble.",
           "drives": [
             "Find water",
@@ -16202,6 +16258,7 @@
           "variants": {
             "dowser": {
               "_id": "npc.variant:starforged/sample_npcs/water_witcher.dowser",
+              "challenge_rank": "dangerous",
               "description": "Waterwitchers are good-natured creatures, and form a close bond with their human handlers. Those folk, the dowsers, rove among remote settlements, peddling their water-finding services to desperate settlers.",
               "name": "Dowser",
               "nature": "Human",
@@ -16223,6 +16280,7 @@
             "title": "Ironsworn: Starforged Rulebook",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "extreme",
           "description": "The scale and strength of the worldbreakers is so beyond our reckoning that some consider them godlike beings. Capable of thriving on verdant jungle worlds, frozen planets, worlds scorched by volcanic activity, and even within barren asteroids in the vacuum of space, these worms possess a wisdom and a cunning that makes them a deadly threat for even the most competent spacer.\n\nWorldbreakers range in size from about the size of a cargo hauler to an unfathomable scale that dwarfs our largest starship. They bore tunnels to pursue their prey, and hibernate in those dark depths to conserve energy. Though blind, worldbreaker worms can detect even the subtlest of footfalls, and they follow these vibrations to eventually consume their quarry—along with any other creatures, starships, or structures that happen to be nearby.",
           "drives": [
             "Lurk within carved depths",
@@ -16247,6 +16305,7 @@
           "variants": {
             "elder_worm": {
               "_id": "npc.variant:starforged/sample_npcs/worldbreaker.elder_worm",
+              "challenge_rank": "epic",
               "description": "Elder worms, those centuries or even millennia old, are the largest and most formidable of the worldbreakers, and yet the least aggressive. They follow inscrutable whims, live in harmony with surrounding flora and fauna, and only hunt when absolutely necessary.",
               "name": "Elder worm",
               "nature": "Creature",
@@ -16254,6 +16313,7 @@
             },
             "worldbreaker_brood": {
               "_id": "npc.variant:starforged/sample_npcs/worldbreaker.worldbreaker_brood",
+              "challenge_rank": "formidable",
               "description": "The young of the worldbreakers are a fraction of the size of their older counterparts, yet still dwarf most humans, and boast a voracious appetite. Unlike their solitary parents, immature worms hunt in small packs, working together to burrow beneath easy prey.",
               "name": "Worldbreaker brood",
               "nature": "Creature",
@@ -67478,6 +67538,28 @@
   },
   "rarities": {},
   "rules": {
+    "challenge_ranks": {
+      "dangerous": {
+        "label": "dangerous",
+        "progress_ticks": 8
+      },
+      "epic": {
+        "label": "epic",
+        "progress_ticks": 1
+      },
+      "extreme": {
+        "label": "extreme",
+        "progress_ticks": 2
+      },
+      "formidable": {
+        "label": "formidable",
+        "progress_ticks": 4
+      },
+      "troublesome": {
+        "label": "troublesome",
+        "progress_ticks": 12
+      }
+    },
     "condition_meters": {
       "health": {
         "description": "Health represents your current physical condition and stamina.",
@@ -67609,39 +67691,84 @@
         "label": "vehicle troubles"
       }
     },
+    "momentum": {
+      "default_reset": 2,
+      "impact_max_penalty": 1,
+      "impact_reset_penalty": 1,
+      "label": "momentum",
+      "max": 10,
+      "min": -6,
+      "starting_value": 2
+    },
+    "position": {
+      "label": "position",
+      "order": [
+        "reactive",
+        "proactive"
+      ],
+      "states": {
+        "proactive": {
+          "label": "in control"
+        },
+        "reactive": {
+          "label": "in a bad spot"
+        }
+      }
+    },
     "special_tracks": {
       "bonds_legacy": {
         "description": "Create connections and build relationships.",
         "label": "bonds",
         "optional": false,
+        "progress": {
+          "experience_per_box": 2,
+          "rollover": {
+            "experience_per_box": 1
+          }
+        },
         "shared": false,
         "tags": {
           "starforged": {
             "legacy_track_xp": true
           }
-        }
+        },
+        "track_kind": "progress"
       },
       "discoveries_legacy": {
         "description": "Explore the Forge and unlock its mysteries.",
         "label": "discoveries",
         "optional": false,
+        "progress": {
+          "experience_per_box": 2,
+          "rollover": {
+            "experience_per_box": 1
+          }
+        },
         "shared": false,
         "tags": {
           "starforged": {
             "legacy_track_xp": true
           }
-        }
+        },
+        "track_kind": "progress"
       },
       "quests_legacy": {
         "description": "Swear vows and do what you must to see them fulfilled.",
         "label": "quests",
         "optional": false,
+        "progress": {
+          "experience_per_box": 2,
+          "rollover": {
+            "experience_per_box": 1
+          }
+        },
         "shared": false,
         "tags": {
           "starforged": {
             "legacy_track_xp": true
           }
-        }
+        },
+        "track_kind": "progress"
       }
     },
     "stats": {
@@ -67746,6 +67873,45 @@
           "oracle_rollable",
           "row"
         ]
+      }
+    },
+    "tracks": {
+      "clock": {
+        "clock": {
+          "segment_options": [
+            4,
+            6,
+            8,
+            10
+          ]
+        },
+        "label": "clock",
+        "track_kind": "clock"
+      },
+      "combat": {
+        "label": "combat",
+        "track_kind": "progress"
+      },
+      "connection": {
+        "label": "connection",
+        "track_kind": "progress"
+      },
+      "expedition": {
+        "label": "expedition",
+        "track_kind": "progress"
+      },
+      "scene_challenge": {
+        "clock": {
+          "segment_options": [
+            4
+          ]
+        },
+        "label": "scene challenge",
+        "track_kind": "hybrid"
+      },
+      "vow": {
+        "label": "vow",
+        "track_kind": "progress"
       }
     }
   },

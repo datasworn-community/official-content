@@ -23,6 +23,7 @@ npcs:
         name: Husk
         nature: Ironlander
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 110
@@ -61,6 +62,7 @@ npcs:
         name: Zealot
         nature: Ironlander
         rank: 1
+        challenge_rank: troublesome
         _source:
           <<: *Source
           page: 111
@@ -108,6 +110,7 @@ npcs:
         name: Atanya
         nature: Firstborn
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 112
@@ -140,6 +143,7 @@ npcs:
         name: Merrow
         nature: Firstborn
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 113
@@ -182,6 +186,7 @@ npcs:
         name: Bladewing
         nature: Animal
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 114
@@ -214,6 +219,7 @@ npcs:
         name: Carrion Newt
         nature: Animal
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 115
@@ -248,6 +254,7 @@ npcs:
         name: Cave Lion
         nature: Animal
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 116
@@ -275,6 +282,7 @@ npcs:
         name: Deep Rat
         nature: Animal
         rank: 1
+        challenge_rank: troublesome
         _source:
           <<: *Source
           page: 117
@@ -307,6 +315,7 @@ npcs:
         name: Nightmare Spider
         nature: Animal
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 118
@@ -341,6 +350,7 @@ npcs:
         name: Shroud Crab
         nature: Animal
         rank: 1
+        challenge_rank: troublesome
         _source:
           <<: *Source
           page: 119
@@ -373,6 +383,7 @@ npcs:
         name: Trog
         nature: Animal
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 120
@@ -416,6 +427,7 @@ npcs:
         name: Chitter
         nature: Beast
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 121
@@ -449,6 +461,7 @@ npcs:
         name: Gnarl
         nature: Beast
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 122
@@ -480,6 +493,7 @@ npcs:
         name: Iron-Wracked Beast
         nature: Beast
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 123
@@ -515,6 +529,7 @@ npcs:
         name: Kraken
         nature: Beast
         rank: 5
+        challenge_rank: epic
         _source:
           <<: *Source
           page: 124
@@ -545,6 +560,7 @@ npcs:
         name: Nightspawn
         nature: Beast
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 125
@@ -581,6 +597,7 @@ npcs:
         name: Rhaskar
         nature: Beast
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 126
@@ -612,6 +629,7 @@ npcs:
         name: Wyrm
         nature: Beast
         rank: 5
+        challenge_rank: epic
         _source:
           <<: *Source
           page: 127
@@ -654,6 +672,7 @@ npcs:
         name: Blighthound
         nature: Horror
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 128
@@ -688,6 +707,7 @@ npcs:
         name: Bog Rot
         nature: Horror
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 129
@@ -723,6 +743,7 @@ npcs:
         name: Bonehorde
         nature: Horror
         rank: 4
+        challenge_rank: extreme
         _source:
           <<: *Source
           page: 130
@@ -758,6 +779,7 @@ npcs:
         name: Thrall
         nature: Horror
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 131
@@ -793,6 +815,7 @@ npcs:
         name: Wight
         nature: Horror
         rank: 3
+        challenge_rank: formidable
         _source:
           <<: *Source
           page: 132
@@ -840,6 +863,7 @@ npcs:
         name: Blood Thorn
         nature: Anomaly
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 138
@@ -870,6 +894,7 @@ npcs:
         name: Circle of Stones
         nature: Anomaly
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 140
@@ -908,6 +933,7 @@ npcs:
         name: Glimmer
         nature: Anomaly
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 142
@@ -947,6 +973,7 @@ npcs:
         name: Gloom
         nature: Anomaly
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 144
@@ -980,6 +1007,7 @@ npcs:
         name: Maelstrom
         nature: Anomaly
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 146
@@ -1013,6 +1041,7 @@ npcs:
         name: Tempest
         nature: Anomaly
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 148
