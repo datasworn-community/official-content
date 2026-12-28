@@ -93,4 +93,42 @@ rules:
       label: bonds
       description: 'As you build relationships and complete quests in the service of others, you create bonds by making the Forge a Bond move.'
       optional: false
+      progress: {}
+  tracks:
+    vow:
+      label: vow
+      track_kind: progress
+    journey:
+      label: journey
+      track_kind: progress
+    combat:
+      label: combat
+      track_kind: progress
+  position:
+    label: initiative
+    states:
+      reactive:
+        label: foe has initiative
+      proactive:
+        label: you have initiative
+    order:
+      - reactive
+      - proactive
+  momentum: {}
+  challenge_ranks:
+    troublesome:
+      label: troublesome
+      progress_ticks: 12
+    dangerous:
+      label: dangerous
+      progress_ticks: 8
+    formidable:
+      label: formidable
+      progress_ticks: 4
+    extreme:
+      label: extreme
+      progress_ticks: 2
+    epic:
+      label: epic
+      progress_ticks: 1
   # tags: {}

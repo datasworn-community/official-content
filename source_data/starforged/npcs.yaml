@@ -24,6 +24,7 @@ npcs:
           <<: *Source
           page: 259
         rank: 2
+        challenge_rank: dangerous
         features:
           - Arachnid monsters with blade-like limbs
           - Plated exoskeleton
@@ -42,12 +43,14 @@ npcs:
             name: Chiton drone pack
             nature: Monster
             rank: 3
+            challenge_rank: formidable
             description: |-
               Chiton drones rarely operate independently. Instead, they hunt and attack in packs under the telepathic control of their queen.
           chiton_queen:
             name: Chiton queen
             nature: Monster
             rank: 4
+            challenge_rank: extreme
             description: |-
               The chiton queen is a massive creature with segmented pincers, an armored carapace, and a bulging, egg-carrying abdomen. From the depths of the nest, it commands its drones telepathically. This psychic communication is so powerful it can even breach human consciousness—troubling dreams and waking hallucinations might be the harbinger of a chiton invasion.
         description: |-
@@ -63,6 +66,7 @@ npcs:
           <<: *Source
           page: 260
         rank: 5
+        challenge_rank: epic
         features:
           - Ancient, mechanical giants
           - Bipedal form
@@ -79,6 +83,7 @@ npcs:
             name: Devotant of the colossi
             nature: Human
             rank: 2
+            challenge_rank: dangerous
             description: |-
               Those who now worship the colossi believe they are the mechanized embodiment of long-forgotten gods, and dedicate their lives to serving them. Many of these cultists are sworn guardians for dormant colossi. Others scour precursor lore, gather relics, and search vaults for the means of awakening them. If they succeed, our doom may be at hand.
         description: |-
@@ -98,6 +103,7 @@ npcs:
           <<: *Source
           page: 261
         rank: 2
+        challenge_rank: dangerous
         features:
           - Translucent, gem-like creatures
           - Shifting form
@@ -114,6 +120,7 @@ npcs:
             name: Convergent crystallid
             nature: Creature
             rank: 4
+            challenge_rank: extreme
             description: |-
               Crystallids are not social creatures. They greedily compete for resources to stock their hoard, and fight savagely among themselves. But when facing a powerful threat, they merge into a communal being. This monstrous form bristles with crystalline spikes and assaults its foes with a multitude of segmented limbs.
         description: |-
@@ -131,6 +138,7 @@ npcs:
           <<: *Source
           page: 262
         rank: 2
+        challenge_rank: dangerous
         features:
           - Cunning ship-hunters with repurposed weapons, armor, and vehicles
           - Body piercings as tokens of victories
@@ -149,11 +157,13 @@ npcs:
             name: Pirate boarding party
             nature: Human
             rank: 3
+            challenge_rank: formidable
             description: |-
               After reeling in a disabled ship, drift pirates breach the hull and swarm the corridors. They target critical systems and compartments to seize the ship and its cargo for their flotilla.
           pirate_cutlass:
             name: Pirate cutlass
             rank: 2
+            challenge_rank: dangerous
             nature: Vehicle
             description: |-
               Drift pirates often strip down commandeered vessels, taking what they need to refit or augment their own ships. What's left is discarded or sold on the black market. A typical pirate cutlass is a haphazard collection of parts, splashed with the colors and sigils of their commanders, built for speed and brutish power. The imposing sight of one of these fierce vessels is enough to send a chill through the heart of even the boldest spacer.
@@ -172,6 +182,7 @@ npcs:
           <<: *Source
           page: 264
         rank: 1
+        challenge_rank: troublesome
         features:
           - Ethereal, spaceborne creatures
           - Fiery, pulsing glow
@@ -187,6 +198,7 @@ npcs:
             name: Wisp congregation
             nature: Creature
             rank: 2
+            challenge_rank: dangerous
             description: |-
               In the depths of space where light and warmth are commodities, ember wisps congregate around sources of energy—such as the engine wake of a starship. Their dazzling display of light and motion is an alluring sight for an isolated spacer. But they also pose a potential threat; they can envelop the hull of a vessel, leeching the starship of precious energy.
         description: |-
@@ -204,6 +216,7 @@ npcs:
           <<: *Source
           page: 265
         rank: 3
+        challenge_rank: formidable
         features:
           - Raiders with scarred flesh and polished armor
           - Powered exosuits and distinctive helms
@@ -221,11 +234,13 @@ npcs:
             name: Firestorm raiding team
             nature: Human
             rank: 4
+            challenge_rank: extreme
             description: |-
               Feared throughout the Forge for their brutal tactics and destructive weaponry, coordinated teams of firestorm troopers descend upon settlements and stations in powered exosuits, flying the banners of their orders amid the smoke and flames of the devastation.
           firestorm_dropship:
             name: Firestorm dropship
             rank: 2
+            challenge_rank: dangerous
             nature: Vehicle
             description: |-
               The bulky, ironclad dropships favored by firestorm clans are designed for a single purpose: deliver an overwhelming force of armored troopers into the fight.
@@ -244,6 +259,7 @@ npcs:
           <<: *Source
           page: 266
         rank: 4
+        challenge_rank: extreme
         features:
           - Massive, water-dwelling creatures
           - Sinuous form
@@ -262,6 +278,7 @@ npcs:
             name: Mega flarewing
             nature: Creature
             rank: 5
+            challenge_rank: epic
             description: |-
               At its perch atop the food chain, a flarewing is safe from other predators and has a typical lifespan of several hundred years. They continue to grow well beyond maturity, reaching incredible size. The most ancient of these beasts are as large as a space cruiser, fiercely territorial, and keenly intelligent. The ghostly shimmer of their bioluminescent lures is a harbinger of imminent death.
         description: |-
@@ -279,6 +296,7 @@ npcs:
         nature: Horror
         summary: Tormented spirits
         rank: 3
+        challenge_rank: formidable
         features:
           - Restless spirits
           - Manifest through unsettling disturbances
@@ -295,6 +313,7 @@ npcs:
           ghost_ship:
             name: Ghost ship
             rank: 3
+            challenge_rank: formidable
             nature: Vehicle
             description: |-
               These forsaken ships cruise through the depths of the Forge, carried by relentless inertia. They are dark and cold, and might initially seem a lucky find to a scavenger or pirate. But those who dare to trespass within these haunted vessels are not alone, and the tormented inhabitants will soon make themselves known.
@@ -315,6 +334,7 @@ npcs:
           page: 269
         summary: Infesting vermin
         rank: 1
+        challenge_rank: troublesome
         features:
           - Furry, rodent-like creatures
           - Long, jutting fangs
@@ -330,6 +350,7 @@ npcs:
             name: Gnawling brood mother
             nature: Creature
             rank: 3
+            challenge_rank: formidable
             description: |-
               These mutated creatures often dwell at the heart of a rampant gnawling infestation. They are many times the size of a gnawling, and protect their nest and broodlings with savage cunning.
         description: |-
@@ -349,6 +370,7 @@ npcs:
         nature: Creature
         summary: Jungle predators
         rank: 2
+        challenge_rank: dangerous
         features:
           - Sleek, feline creatures
           - Eyeless visage
@@ -366,6 +388,7 @@ npcs:
             name: Howlcat pack
             nature: Creature
             rank: 3
+            challenge_rank: formidable
             description: |-
               Though deadly on its own, the howlcat usually hunts in a pack of three or four of its kind. Prowling through the jungle, a pack of howlcats can surround and overwhelm their prey with lethal prowess, coordinating their attacks via shrill calls.
         description: |-
@@ -385,6 +408,7 @@ npcs:
           <<: *Source
           page: 272
         rank: 3
+        challenge_rank: formidable
         features:
           - Squid-like machines
           - Armored shell
@@ -403,12 +427,14 @@ npcs:
             name: Machine mites
             nature: Machine
             rank: 2
+            challenge_rank: dangerous
             description: |-
               Iron augers self-replicate by producing swarms of tiny machine spawn. When those offspring come within range of a source of minerals or metals, they latch onto it and begin consuming the energy-giving material. Experienced spacers make a close inspection of their ship when pulling into port; a horde of undetected machine mites can eventually strip a craft of its outer hull.
           planet_eater:
             name: Planet-eater
             nature: Machine
             rank: 5
+            challenge_rank: epic
             description: |-
               Over time, an iron auger grows in size and power as it greedily processes scavenged materials and reconstructs its own form. Some spacers tell stories of an auger so titanic that it devours entire worlds to feed the furnaces of its mighty engines.
         description: |-
@@ -426,6 +452,7 @@ npcs:
         nature: Monster
         summary: Parasitic planets
         rank: 4
+        challenge_rank: extreme
         features:
           - Writhing tendrils sprouting from a desiccated host
           - Barbed thorns dripping with ichor
@@ -441,6 +468,7 @@ npcs:
             name: Flowering puppet vine
             nature: Monster
             rank: 3
+            challenge_rank: formidable
             description: |-
               After a host is reduced to decaying, mummified flesh and cracked bones, the puppet vine remains anchored to the now-immobile corpse. In this final stage of its life-cycle, the vines sprout alluring crimson flowers to attract unwary victims.
         description: |-
@@ -458,6 +486,7 @@ npcs:
           <<: *Source
           page: 274
         rank: 3
+        challenge_rank: formidable
         features:
           - Flying creatures with a cinder-colored carapace
           - Folding, armored wings
@@ -476,6 +505,7 @@ npcs:
             nature: Creature
             name: Pyralis youngling
             rank: 2
+            challenge_rank: dangerous
             description: |-
               The carapace of a dying pyralis cracks and falls away to reveal a single, stone-like egg. This offspring, slowly nurtured by the heat of the fiery landscape, finally emerges after several months. Smaller than its progenitor but no less fierce, the youngling immediately takes flight and goes on the hunt.
         description: |-
@@ -492,6 +522,7 @@ npcs:
         nature: Horror
         summary: Shambling undead
         rank: 2
+        challenge_rank: dangerous
         _source:
           <<: *Source
           page: 275
@@ -511,6 +542,7 @@ npcs:
             name: Chimera
             nature: Horror
             rank: 4
+            challenge_rank: extreme
             description: |-
               When many beings perish in the same site, the chaotic forces of the Forge can create a chimera—multiple undead bodies fused into a twisted, massive entity that knows only pain and hunger. When a dozen blood-tinged eyes focus on you, when the gibbering mouths open at once to scream, your only hope is a quick death.
         description: |-
@@ -530,6 +562,7 @@ npcs:
           <<: *Source
           page: 276
         rank: 2
+        challenge_rank: dangerous
         features:
           - Raiders with cobbled-together weapons and armor
           - Ramshackle vehicles
@@ -546,11 +579,13 @@ npcs:
             name: Hover prowlers
             nature: Human
             rank: 3
+            challenge_rank: formidable
             description: |-
               Teams of bandits, riding jerry-built hoverbikes and skiffs, are the vanguard for planetside raids. They scout settlement defenses, ride as escort for the clan's war rig, and create chaos to overrun defenders.
           war_rig:
             name: War rig
             rank: 4
+            challenge_rank: extreme
             nature: Vehicle
             description: |-
               At the onset of a raid, a scrap bandit clan's war rig is deployed by a heavy transport ship beyond a settlement's defenses. These mobile fortresses vary in form and function—some use hover tech, others thunder across the landscape on wheels or treads, a few trudge along on articulated metal legs. All are heavily armored, bristling with weapons, and fiercely defended by the bandits. The mere sight of the rig as it approaches is often enough for a settlement to surrender and agree to any demand.
@@ -567,6 +602,7 @@ npcs:
           page: 278
         summary: Helper bots
         rank: 2
+        challenge_rank: dangerous
         features:
           - Purpose-built helper machines
           - Clicking, whirring innards
@@ -584,6 +620,7 @@ npcs:
             name: Enforcer
             nature: Machine
             rank: 3
+            challenge_rank: formidable
             description: |-
               Though most often encountered as labor and service units, many servitors are deployed as brutes, guards, and soldiers. Their resistance to damage and survivability in harsh environs makes them ideal fighters for those who can afford them. Enforcers are often used by tyrannical factions to keep settlements passive and productive.
         description: |-
@@ -601,6 +638,7 @@ npcs:
           <<: *Source
           page: 279
         rank: 2
+        challenge_rank: dangerous
         features:
           - Muscular creatures with columnar legs
           - Large, curved horns
@@ -618,12 +656,14 @@ npcs:
             name: Sicklehorn matriarch
             nature: Creature
             rank: 3
+            challenge_rank: formidable
             description: |-
               A powerful matriarch leads each sicklehorn herd. She is larger than other members, with a thicker hide and more elaborate horns. A matriarch is formidable on her own, but typically has the strongest members of the herd by her side.
           sicklehorn_stampede:
             name: Sicklehorn stampede
             nature: Creature
             rank: 4
+            challenge_rank: extreme
             description: |-
               Sicklehorns are gentle-natured, but when startled or facing a threat, they will stampede as a group. A herd of charging sicklehorn can run at incredible speeds over the most rugged of terrain, laying waste to anything in its path.
         description: |-
@@ -641,6 +681,7 @@ npcs:
         nature: Creature
         summary: Living skyborne islands
         rank: 3
+        challenge_rank: formidable
         features:
           - Floating, living habitats
           - Glowing core
@@ -657,6 +698,7 @@ npcs:
             name: Roost swarm
             nature: Creature
             rank: 4
+            challenge_rank: extreme
             description: |-
               When a roost is threatened, the symbiotic lifeforms it shelters mobilize to protect their home. The compulsion to defend the roost is so strong that the swarm's instinct for self preservation is suppressed. They attack in a fierce cyclone of wing, teeth, and claw.
         description: |-
@@ -677,6 +719,7 @@ npcs:
         nature: Monster
         summary: Bio/machine corruption
         rank: 3
+        challenge_rank: formidable
         features:
           - Machines fused with biological corruption
           - Creeping ooze, scintillating with energy
@@ -693,11 +736,13 @@ npcs:
             name: Infected bot
             nature: Machine
             rank: 2
+            challenge_rank: dangerous
             description: |-
               When bots fall prey to technoplasm outbreaks, they are transformed into horrific amalgams of machine and living proto-ooze. Once subsumed, they set out to serve the primitive impulses of the infection, defending affected sites and finding new machines to corrupt.
           scourge_ship:
             name: Scourge ship
             rank: 4
+            challenge_rank: extreme
             nature: Vehicle
             description: |-
               These corrupted vessels, their crews long-dead, their hulls wracked by creeping slime and grasping pseudopods, prowl the depths of the Forge in search of new ships and stations to infect. Inside, the gelatinous mass of the technoplasm slithers through darkened corridors. Tendrils of the ooze bore into bulkheads and machinery like marbleized fat through a chunk of meat.
@@ -716,6 +761,7 @@ npcs:
         nature: Creature
         summary: Benevolent spacegoing guides
         rank: 3
+        challenge_rank: formidable
         features:
           - Graceful, spaceborne creatures
           - Shimmering, torpedo-shaped form
@@ -732,6 +778,7 @@ npcs:
             name: Shepherd pod
             nature: Creature
             rank: 4
+            challenge_rank: extreme
             description: |-
               Void shepherds are communal beings, and typically travel in groups of a dozen or more. When facing a danger, they coordinate to protect the young and vulnerable of the pod.
         description: |-
@@ -751,6 +798,7 @@ npcs:
         nature: Human
         summary: Long-lived super soldiers
         rank: 3
+        challenge_rank: formidable
         features:
           - Long-lived humans with powerful physiques
           - Grizzled and stern
@@ -767,12 +815,14 @@ npcs:
             name: Warden cohort
             nature: Human
             rank: 4
+            challenge_rank: extreme
             description: |-
               Many of the surviving wardens left the battlefield behind, but some now serve as guns-for-hire, banding together to form small mercenary companies. Five wardens are as effective as fifty soldiers.
           fury:
             name: Fury
             nature: Monster
             rank: 5
+            challenge_rank: epic
             description: |-
               The modifications that gave rise to the wardens can result in rare mutations that ravage their mind and body, stripping away their humanity. Wardens call these monstrous lost souls the furies, and are haunted by the possibility they may someday become one of them.
         description: |-
@@ -790,6 +840,7 @@ npcs:
         nature: Creature
         summary: Friendly, water-finding diggers
         rank: 3
+        challenge_rank: formidable
         features:
           - Affable, horse-sized creatures
           - Stout, furry form
@@ -807,6 +858,7 @@ npcs:
             name: Dowser
             nature: Human
             rank: 2
+            challenge_rank: dangerous
             description: |-
               Waterwitchers are good-natured creatures, and form a close bond with their human handlers. Those folk, the dowsers, rove among remote settlements, peddling their water-finding services to desperate settlers.
         description: |-
@@ -826,6 +878,7 @@ npcs:
         nature: Creature
         summary: Titanic worms
         rank: 4
+        challenge_rank: extreme
         features:
           - Titanic worm-like creatures
           - Gaping maw with rotating, earth-grinding teeth
@@ -842,12 +895,14 @@ npcs:
             name: Worldbreaker brood
             nature: Creature
             rank: 3
+            challenge_rank: formidable
             description: |-
               The young of the worldbreakers are a fraction of the size of their older counterparts, yet still dwarf most humans, and boast a voracious appetite. Unlike their solitary parents, immature worms hunt in small packs, working together to burrow beneath easy prey.
           elder_worm:
             name: Elder worm
             nature: Creature
             rank: 5
+            challenge_rank: epic
             description: |-
               Elder worms, those centuries or even millennia old, are the largest and most formidable of the worldbreakers, and yet the least aggressive. They follow inscrutable whims, live in harmony with surrounding flora and fauna, and only hunt when absolutely necessary.
         description: |-

@@ -15,4 +15,9 @@ rules:
       label: failure track
       description: Rewards your Ironsworn character for the lessons learned when you fail to overcome challenges.
       optional: true
+      progress: {}
+  tracks:
+    delve:
+      label: delve
+      track_kind: progress
 

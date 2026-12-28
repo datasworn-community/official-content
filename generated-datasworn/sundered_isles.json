@@ -7727,7 +7727,7 @@
       "name": "Shawn Tomkin"
     }
   ],
-  "datasworn_version": "0.4.0",
+  "datasworn_version": "0.5.0",
   "date": "2024-07-01",
   "delve_sites": {},
   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0",
@@ -69053,6 +69053,7 @@
   },
   "rarities": {},
   "rules": {
+    "challenge_ranks": {},
     "condition_meters": {},
     "impacts": {},
     "special_tracks": {},
@@ -69230,7 +69231,8 @@
           "row"
         ]
       }
-    }
+    },
+    "tracks": {}
   },
   "ruleset": "starforged",
   "site_domains": {},

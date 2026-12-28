@@ -7,7 +7,7 @@
       "name": "Shawn Tomkin"
     }
   ],
-  "datasworn_version": "0.4.0",
+  "datasworn_version": "0.5.0",
   "date": "2020-02-13",
   "delve_sites": {
     "alvas_rest": {
@@ -24,6 +24,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "dangerous",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/alvas_rest.0",
@@ -152,6 +153,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "formidable",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/bleakroot_depths.0",
@@ -280,6 +282,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "formidable",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/bonewilds.0",
@@ -407,6 +410,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "epic",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/darkfall_caves.0",
@@ -534,6 +538,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "dangerous",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/deeprot_bog.0",
@@ -661,6 +666,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "extreme",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/egans_folly.0",
@@ -788,6 +794,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "formidable",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/foulwater_plunge.0",
@@ -916,6 +923,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "formidable",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/frostmark.0",
@@ -1044,6 +1052,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "extreme",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/greathammer_deep.0",
@@ -1171,6 +1180,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "formidable",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/holdfast_barrow.0",
@@ -1298,6 +1308,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "extreme",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/hollowmount_island.0",
@@ -1424,6 +1435,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "extreme",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/icebound_reach.0",
@@ -1552,6 +1564,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "formidable",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/lastrock_mine.0",
@@ -1679,6 +1692,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "extreme",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/redhome_sanctum.0",
@@ -1805,6 +1819,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "extreme",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/sinking_temple.0",
@@ -1931,6 +1946,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "formidable",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/smoldering_wood.0",
@@ -2058,6 +2074,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "formidable",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/stillgrave_mire.0",
@@ -2186,6 +2203,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "extreme",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/stonesong_spire.0",
@@ -2314,6 +2332,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "dangerous",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/topplekeep.0",
@@ -2440,6 +2459,7 @@
         "title": "Ironsworn: Delve",
         "url": "https://ironswornrpg.com"
       },
+      "challenge_rank": "extreme",
       "denizens": [
         {
           "_id": "delve_site.denizen:delve/trail_of_spirits.0",
@@ -3117,6 +3137,7 @@
           },
           "roll_type": "progress_roll",
           "text": "When __your exploration of a site comes to an end__, roll the challenge dice and compare to your progress. Momentum is ignored on this roll.\n\nOn a __strong hit__, you locate your objective and the situation favors you. Choose one.\n\n  * Make another move now (not a progress move), and add +1.\n  * Take +1 momentum.\n\nOn a __weak hit__, you locate your objective but face an unforeseen hazard or complication. Envision what you find ([Ask the Oracle](datasworn:move:classic/fate/ask_the_oracle) if unsure).\n\nOn a __miss__, your objective falls out of reach, you have been misled about the nature of your objective, or you discover that this site holds unexpected depths. If you continue your exploration, clear all but one filled progress and raise the site’s rank by one (if not already epic).",
+          "track_type": "delve",
           "tracks": {
             "category": "Delve",
             "controls": {}
@@ -3710,6 +3731,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "These carnivorous creatures dwell in caves and ruins, and emerge at night to hunt. They have a lean, angular form, with a wingspan as wide as an Ironlander’s outstretched arms.\n\nThey typically feed on smaller prey, but a pack of hungry bladewings will harass larger victims, diving and slashing in coordinated attacks. During the long nights of winter, swarms of these creatures have descended on Ironlander settlements or unwary travelers.",
           "drives": [
             "Take flight under the cover of darkness",
@@ -3746,6 +3768,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "These semiaquatic creatures dwell within the freshwater rivers and subterranean waterways of the Ironlands. They have a long, eel-like body, a flat head, and short, claw-tipped legs.\n\nA mature adult grows to the length of a horse. They are ungainly on land, but fast and agile within the water. They prefer to attack landbound prey by lurking along the water’s edge and waiting for an unfortunate animal (or Ironlander) to come near their hiding spot.\n\nCarrion newts lay their eggs within the carcass of their kills. The rotting body nurtures the eggs and feeds the young newts until they burst forth into the world. If you come upon a corpse at the water’s edge—be cautious. It might be filled with dozens of hungry young newts.",
           "drives": [
             "Hunt and feed",
@@ -3783,6 +3806,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "Cave lions are sleek, powerful creatures who dwell primarily in the [Hinterlands](datasworn:atlas_entry:classic/ironlands/hinterlands) and [Tempest Hills](datasworn:atlas_entry:classic/ironlands/tempest_hills). They lair in caverns and other hidden places, emerging to hunt prey such as deer, boar, and rodents. They are typically solitary creatures, but have been seen working together to bring down larger quarry. Even a [mammoth](datasworn:npc:classic/beasts/mammoth) is no match for a determined pack of cave lions.",
           "drives": [
             "Hunt"
@@ -3817,6 +3841,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "troublesome",
           "description": "These foul, oversized rats have squat bodies and stubby tails. They are essentially blind, but navigate through smell and touch.\n\nDeep rats are constantly collecting food and will eat anything even vaguely edible. They often dwell in caves or subterranean structures, digging compulsively to expand their lair. In those places, they serve as fodder for greater creatures.",
           "drives": [
             "Dig",
@@ -3854,6 +3879,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "Nightmare spiders are monstrous creatures which dwell in caves, ruins, thick woods, and other dark places. They have narrow, translucent bodies, three pairs of black eyes, and long, slender legs. They typically feed on bats and rodents, but are opportunistic hunters and attack anything straying into their path or stumbling into their webbing. Their lairs are often strung with large silk egg sacs.\n\nFor smaller animals, the toxic bite of the nightmare spider causes paralysis. For a typical Ironlander, it dulls the senses and induces vivid hallucinations. It is these frightening, dreamlike visions which earn the creature its name.",
           "drives": [
             "Lurk in darkness",
@@ -3892,6 +3918,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "troublesome",
           "description": "Shroud crabs threaten careless or unlucky Ironlanders along coasts and icereaches. They have long legs, a segmented tail, and large, serrated claws.\n\nTheir carapace changes color to perfectly match their environment, making them nearly invisible among rocks or ice. When potential prey strays near, a shroud crab uses its powerful legs to spring at its victim. Then, it wraps around them in a horrible embrace, stabbing and slashing with its claws and barbed tail.\n\nPacks of shroud crabs are known to work in tandem to bring down large prey. Some report seeing mighty elk engulfed by these voracious creatures. On occasion, the body of a missing Ironlander is found with their flesh picked clean to the bones.",
           "drives": [
             "Lie hidden among rocks and ice",
@@ -3929,6 +3956,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "Trogs are warm-blooded reptilian animals. They dwell in the deepest places of the Ironlands, but have moved closer to the surface in recent years. Some suggest a greater threat in those dark domains is driving them toward the surface. Many a barrow or underkeep has been breached by trogs who tunnel into those spaces.\n\nThey are strong and agile, able to run, climb, and swim with equal speed. When they stand on two legs as a display of aggression, they are nearly as tall as an Ironlander. They have a hunched back lined with a ridge of spines, a long snout, and serrated teeth. Their scales glimmer with a colorful, ghostly light. Their bite is as powerful and unyielding as a hammer blow.",
           "drives": [
             "Lurk in darkness",
@@ -3991,6 +4019,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "A blood thorn is a malignant, carnivorous plant. It seizes its victims with long, creeping tendrils. Then, it leeches their life through hollow thorns, eventually bleeding them dry.\n\nBlood thorns appear in woodland areas throughout the Ironlands. They are especially common in the [Deep Wilds](datasworn:atlas_entry:classic/ironlands/deep_wilds), where they often encircle [elf](datasworn:npc:classic/firstborn/elf) villages. Some suspect they are cultivated by the elves, or share a symbiotic relationship with them.",
           "drives": [
             "Consume blood",
@@ -4027,6 +4056,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "The ancient standing stones, crafted long before we settled here, preserve the memories and secrets of the Ironlands.\n\nBecause the stones are often hidden within dense thickets, buried in snow, or obscured by veils of mist, a traveler may find themselves unexpectedly breaking the boundary of a circle. The stones hunger for new knowledge, and our memories are fodder for their insatiable appetites. What they take is sometimes gone forever.\n\nSome Ironlanders enter a circle willingly. Perhaps they hope to abandon a painful memory to the stones, discarding that piece of themselves like slag hammered from wrought iron. Then, there are those who wish to forsake the world and live with their memories. For them, an unreal life within the circle is better than the cruel reality outside of it.\n\nThose in need of information may choose to risk a negotiation within a circle. Knowledge for knowledge is the customary trade, but the stones are cunning and may demand a more horrible price.",
           "drives": [
             "Preserve age-old secrets",
@@ -4064,6 +4094,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "The glimmer are beings of mysterious origin and intent. They are most often encountered as particles of light which coalesce into a luminous humanoid or animal form.\n\nThey are drawn to those who need guidance. For wayward travelers and seekers of hidden things, a glimmer will make a silent offer of passage. Relief from the dangers of the Ironlands or a quick journey to a distant destination is a tempting invitation, but not without its own price.\n\nThe path the glimmer reveals is not wholly of our world. It can descend into the past, or climb into the future. It can wend its way across other lands and through strange realities. These trails are navigated not just by the glimmer, but by ancient, baneful things beyond comprehension.\n\nIf you accept a glimmer’s guidance, steel yourself for the journey. Envision the places and people that give you hope, and you may find yourself among them. But do not be distracted. The temptations and terrors along the way can lead all but the most resolute astray. To be lost along a glimmer’s path is to remain lost—perhaps forever.",
           "drives": [
             "Illuminate the darkness",
@@ -4100,6 +4131,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "A gloom is a mass of malignant shadow. It dwells in dark places beneath the earth, or in the shadows of thick woods. At twilight and during the long gray days of winter, it emerges from its lightless refuge to sate its hunger.\n\nThe gloom’s amorphous form cannot exert physical force. Instead, it will draw in its victims through illusion, mimicking familiar voices or forms. Or it will use the cover of darkness to ambush unwary prey. Once enveloped, the victim is a captive audience for the gloom’s apparitions, forced to face their innermost doubts and fears. The gloom picks at their sanity like a scavenger cleaning meat from bones. After a time, there is nothing left but an empty shell.\n\nIf trapped within a gloom, let your conviction and courage be your light. Against hopelessness, find hope. Against despair, find peace of mind. Against terror, find faith. In the darkness, it is not the gloom that is your enemy. It is yourself.",
           "drives": [
             "Envelop all in shadow",
@@ -4137,6 +4169,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "In coastal waters and cavern pools, these swirling vortexes of frigid water drag the unwary into their depths, stealing the breath from their lungs.\n\nMaelstroms often manifest in places of great loss and tragedy, on the sites of shipwrecks or the watery graves of drowned travelers. The debris swept into the maelstrom’s heart batter armor and flesh. The voices of the maelstrom’s victims, ripped from their chests with their dying breaths, cry out from the turbulent water.",
           "drives": [
             "Engulf victims",
@@ -4175,6 +4208,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "A tempest is a fierce, unnatural storm. It can appear in any season or in any weather, but is larger and more powerful in the depths of winter. It is drawn to the warmth of living beings, and seeks to douse that life as one would snuff out a candle.\n\nA tempest’s true nature is a mystery. Is it intelligent, or just a force of nature? Those who survive an encounter sometimes report hearing hushed voices and seeing strange forms within the whirlwind. Some few tell tales of the eye of the storm, where the colds and wind abate, and where relief from certain death is offered—for a price.",
           "drives": [
             "Seek warmth, and snuff it out"
@@ -4232,6 +4266,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "Chitters are unnaturally large insects which dwell underground, nesting in subterranean caves, ruins and barrows. They stand half the height of an Ironlander, and move on six segmented legs.\n\nThey are primarily scavengers, using their keen sense of smell to locate and retrieve carcasses above or below ground. Instead of eyes, chitters have three thumb-sized holes in the center of their heads through which they issue a distinctive twittering sound. This call is used to communicate with others of its kind and to help visualize their surroundings—much like bats find their way in darkness.\n\nThey are covered in a rigid shell, and their mandibles are as sharp and destructive as a finely forged blade. They are not necessarily hostile, but will aggressively defend their nests or fight to secure a food source.\n\nAs a last resort, a chitter may attack by spewing the contents of its stomach in a noxious spray, leaving all but the hardiest of Ironlanders temporarily blinded and retching.",
           "drives": [
             "Sniff out food",
@@ -4267,6 +4302,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "extreme",
           "description": "Gnarls dwell in woodlands throughout the Ironlands. The tallest of them are nearly the height of towering trees, with a long neck and legs as stout as trunks. Atop their heads are sprays of horns which twist and intertwine like slender branches. They roam the forest alone or in small family groups, feeding on lichen, leaves, and other plants. They are not naturally aggressive, but are mighty foes when threatened.\n\nThe color of a gnarl’s bark-like hide changes through its life, emulating the passage of the seasons. A young gnarl’s hide is the verdant green of spring. As they mature, it transitions to the deeper brown-green of summer, then the burnished amber of fall, and finally the cold gray of winter. To protect itself from potential predators, a gnarl will stand among a copse of trees. It will plant its feet, straighten its back, stretch its neck, and stay perfectly still, blending in with its surroundings.\n\nThe low, resonant call of a gnarl can carry for miles. It is a lonely sound, as evocative and heartrending as the most mournful funeral song.",
           "drives": [
             "Keep to the woodlands",
@@ -4304,6 +4340,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "We don’t know the origin of the Iron Blight, nor do we know its cure. It inflicts creatures of the wilds and transforms their flesh slowly to iron. These pitiful but powerful beasts are scarred by patches of metal flesh within ragged, weeping wounds. The iron is like a parasite, devouring the host as it torments them with unstoppable pain and insatiable hunger. Their howls echo with animalistic agony and the clangor of hammer against anvil.\n\nIn time, the Blight takes too much, and the beast dies while it is still more flesh than iron. We pray a creature never survives beyond that stage. What would it become?",
           "drives": [
             "Feed the insatiable hunger",
@@ -4340,6 +4377,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "epic",
           "description": "The kraken is a sea beast, as large as the mightiest longship. It is octopoid in form, with eight arms, two longer feeding tentacles, and a beak-like mouth. It emerges from the depths to hunt whales, sharks, and other large sea creatures. It is also prone to attack any Ironlander ships which stray into its waters, plucking the crew off the deck and crushing the vessel as easily as one would snap a piece of kindling.",
           "drives": [
             "Lurk in unfathomable depths",
@@ -4379,6 +4417,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "What we call the nightspawn are mutated beasts which take a variety of forms. Some are animal-like, or combine the characteristics of different creatures. Others are bizarre aberrations seemingly born of chaos. A few even possess twisted mockeries of human features.\n\nThey are rare beasts, but dwell in every region and environment of the Ironlands, from the dark waters of the [Ragged Coast](datasworn:atlas_entry:classic/ironlands/ragged_coast) to the icy plains of the [Shattered Wastes](datasworn:atlas_entry:classic/ironlands/shattered_wastes). Often, they protect ancient ruins, forgotten relics, and other secrets. They watch and wait, and show no mercy to those who trespass in their domain.\n\nWe do not know the origin of the nightspawn. They are enigmatic creatures, rarely emerging from their dark lairs except during the long nights of winter. Is it the latent magic of these lands which gives them life? Have they passed through the veil from some other realm? Perhaps some questions are best left unanswered.",
           "drives": [
             "Guard against intruders",
@@ -4412,6 +4451,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "extreme",
           "description": "In the language of the [atanya](datasworn:npc:delve/firstborn/atanya), rhaskar means “white death.” This mighty beast dwells within northern waters and amid frozen icereaches. It hunts along shorelines, lurks beneath ice, or tracks the frigid wastes in search of prey. Some rhaskar have even been known to attack ships in coastal waters. It is a highly territorial creature, and does not abide trespassers within its domain.\n\nWith its mane of dorsal fur and long, angular head, the rhaskar looks like a fusion of shark and bear—and embodies the strength and cunning of both. It is the uncaring ferocity of these cold northern realms given form.",
           "drives": [
             "Protect territory",
@@ -4450,6 +4490,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "epic",
           "description": "Wyrms are massive serpentine creatures. They are kin to the wyverns, but are much larger and wingless. Their lairs are found in deep caves, subterranean vaults, or at the heart of dense forests. They hibernate in those places for weeks or months at a time, waking only to satiate their massive appetites. They are low-slung beasts, with short, thick legs, elongated jaws, and a dense hide.\n\nFiercely territorial, a wyrm is sure to attack any who stray into their domain. It can sense movement through vibration, and its golden eyes can pierce the thickest darkness.",
           "drives": [
             "Protect territory",
@@ -4512,6 +4553,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "These people of the sea dwell among the [Barrier Islands](datasworn:atlas_entry:classic/ironlands/barrier_islands), along the [Ragged Coast](datasworn:atlas_entry:classic/ironlands/ragged_coast), and amid the frozen landscapes of the far north. Some live in isolated villages clinging to rugged shores, or as nomads among the icereaches. Others spend their lives aboard finely-crafted vessels called drift-homes. These ships find safe anchorage during the cruelest depths of winter, and return to the sea in calmer months.\n\nThe atanya are a diverse people, but most are well-suited to a life amid the northern climes. They are strong, hardy, and long-lived. Their height and stout forms give them an imposing physical presence, but they are generally good-natured. They have an unnatural sense of the coming weather and an innate understanding of the sea. Some say they once lived in the depths of the ocean, but were cursed by a forsaken god and banished to the world above.",
           "drives": [
             "Hunt and fish",
@@ -4549,6 +4591,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "These semiaquatic beings dwell within coastal waters, sea caves, and saltwater marshes. They are fierce protectors of their realm, driven by a zealous devotion to their gods. Their eyes are large and glossy black. They have hunched forms and long limbs, and move with deadly grace in watery environments. Their language is a cacophony of clicks, low grunts, and whistles.\n\nThey war against the [atanya](datasworn:npc:delve/firstborn/atanya) clans, rarely interact with other firstborn, and are openly hostile to Ironlanders. They emerge from their sunken lairs to swarm over ships or coastal settlements, dragging their victims into the depths. As night falls, the people of seaside villages light their torches, ward their gates, and keep an eye to the waters.",
           "drives": [
             "Blood for the deep gods"
@@ -4608,6 +4651,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "Blighthounds lurk on blood-soaked battlefields, on the outskirts of settlements destined for famine, or within the dark catacombs of ancient tombs. Drawn to the dead, and foretelling great doom, they are capable predators and grim messengers of death.\n\nThey appear as gaunt, emaciated hounds, often mistaken for starving animals at first glance. Their fiendish form reveals itself in blood-red eyes, sweeping horns, and skin the texture of charred and blistered wood.",
           "drives": [
             "Portend death",
@@ -4645,6 +4689,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "Long ago, before we arrived on the shores of the Ironlands, other people lived here. Some of those folk dwelled in what we now call the [Flooded Lands](datasworn:atlas_entry:classic/ironlands/flooded_lands), and laid their kin to rest in the vast peat bogs of that place.\n\nA few of those dead do not rest, and rise as bog rots. They are horrible creatures, with preserved flesh stained and withered like old leather. Their eyes are black pits, and their mouths hang open in a perpetual, silent scream.\n\nIt is said a bog rot can only find rest by committing another victim to the mire. A soul for a soul. In those final moments, the creature whispers of ancient secrets and forbidden lore, as if unloading the burden of that dark knowledge. For those few who escape the grasp of a bog rot, these awful truths are sometimes worse than death.",
           "drives": [
             "Rise to seek out the living",
@@ -4682,6 +4727,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "extreme",
           "description": "A bonehorde is a mass of moldering skeletal remains given unnatural life. They are spawned in old battlefields or tombs, but often range beyond those places to seek out new victims. At the heart of a horde, surrounded by layers of clattering bones, are the remains of the spiteful being who gives the horror its cruel intelligence.\n\nIts form varies. In tight spaces, a bonehorde may appear as an amorphous mound or as a spider-like entity with long, skittering limbs. In the open, it can crudely mimic the shape of an animal or person. The bones constantly shift—snapping like dry twigs—to accommodate its environment, propel its movement, and lash out against its victims.",
           "drives": [
             "Destroy and kill",
@@ -4718,6 +4764,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "dangerous",
           "description": "A thrall is a living person controlled by the will of a powerful undead spirit. The malignant presence can lie dormant for some time, feeding on the suffering of the host and subtly manipulating them to achieve its mysterious and often malevolent ends. Once the host is weakened, the spirit supplants their will entirely.",
           "drives": [
             "Endure beyond death",
@@ -4755,6 +4802,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "Wights are beings who carry out their sworn charge—to protect a place, object or person—even beyond death. They retain their reasoning and intelligence, but are driven obsessively by this singular purpose.\n\nA wight’s steadfast will can delay their inevitable physical decay for decades, but they are marked by death nonetheless. They have the pallor of a freshly entombed corpse, with sallow skin stretched thin over bones. They often hide their corrupted features behind iron burial masks.\n\nSome wights wield the armor and weapons they favored in life, and are relentless, unyielding fighters. Others master dark rituals, empowered by the knowledge of what lies beyond our mortal realm.\n\nA wight who forsakes their vow will continue their tortured existence as a bonewalker, fated to lurk forever at the precipice of death.",
           "drives": [
             "Stand in defense"
@@ -4813,6 +4861,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "formidable",
           "description": "A husk is what remains of an Ironlander whose body, mind, and soul are hollowed out by dark magic. In their unquenchable thirst for power, they use their own essence to power foul rituals. Bit by bit, they give themselves to this ruinous path. They abandon their kin. They forsake their former lives. Their physical form wastes away. Their mind is shattered.\n\nIn time, only the husk is left. They are a needful thing, tormented by the memory of all they have lost, but willing to lose even more in their quest for power.\n\nA husk may make tempting offers of rituals or rarities, but be wary. Their bargains are always in their own favor. When they turn against you, a husk is a cunning foe. They weave dreadful spells, summon swarms of lesser creatures, and unleash a savagery inflamed by their anguish.",
           "drives": [
             "Make others suffer as they have",
@@ -4851,6 +4900,7 @@
             "title": "Ironsworn: Delve",
             "url": "https://ironswornrpg.com"
           },
+          "challenge_rank": "troublesome",
           "description": "Zealots are those we have lost to their faith. Friends and loved ones are discarded or forgotten. Communities are left behind. Possessions are discarded or turned over to the needs of the sect. They live for one purpose, and all other vows are forsaken. This single-minded devotion changes them, sometimes irrevocably.\n\nSome zealots worship ancient, forgotten gods, and seek to return them to their former horrible glory. Others serve new religious movements, caught up in promises of a better life. Some worship mortal leaders as if they were gods—perhaps even believing them to be the avatar of divinity.\n\nThis sense of belonging, of purpose, can be a powerful lure in this perilous land.",
           "drives": [
             "Serve the faith",
@@ -17344,6 +17394,7 @@
     }
   },
   "rules": {
+    "challenge_ranks": {},
     "condition_meters": {},
     "impacts": {},
     "special_tracks": {
@@ -17351,11 +17402,21 @@
         "description": "Rewards your Ironsworn character for the lessons learned when you fail to overcome challenges.",
         "label": "failure track",
         "optional": true,
-        "shared": false
+        "progress": {
+          "experience_per_box": 0
+        },
+        "shared": false,
+        "track_kind": "progress"
       }
     },
     "stats": {},
-    "tags": {}
+    "tags": {},
+    "tracks": {
+      "delve": {
+        "label": "delve",
+        "track_kind": "progress"
+      }
+    }
   },
   "ruleset": "classic",
   "site_domains": {

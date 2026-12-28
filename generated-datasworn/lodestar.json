@@ -7,7 +7,7 @@
       "name": "Shawn Tomkin"
     }
   ],
-  "datasworn_version": "0.4.0",
+  "datasworn_version": "0.5.0",
   "date": "2025-05-01",
   "delve_sites": {},
   "expansion_dependencies": {
@@ -358,6 +358,7 @@
           },
           "roll_type": "progress_roll",
           "text": "When __the scene challenge countdown track or progress track is filled, or when events lead to the scene’s conclusion__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, you achieve your objective unconditionally.\n\nOn a __weak hit__, you succeed, but not without cost. You must [Pay the Price](datasworn:move:classic/fate/pay_the_price). Make this a minor cost relative to the scope of the scene.\n\nOn a __miss__, you fail or are undermined by a dire turn of events. [Pay the Price](datasworn:move:classic/fate/pay_the_price).",
+          "track_type": "scene_challenge",
           "tracks": {
             "category": "Scene Challenge",
             "controls": {}
@@ -17386,6 +17387,25 @@
     }
   },
   "rarities": {},
+  "rules": {
+    "challenge_ranks": {},
+    "condition_meters": {},
+    "impacts": {},
+    "special_tracks": {},
+    "stats": {},
+    "tags": {},
+    "tracks": {
+      "scene_challenge": {
+        "clock": {
+          "segment_options": [
+            4
+          ]
+        },
+        "label": "scene challenge",
+        "track_kind": "hybrid"
+      }
+    }
+  },
   "ruleset": "classic",
   "site_domains": {},
   "site_themes": {},

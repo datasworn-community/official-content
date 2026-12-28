@@ -451,6 +451,7 @@ moves:
         name: Fulfill Your Vow
         roll_type: progress_roll
         type: move
+        track_type: vow
         tracks:
           category: Vow
         trigger:
@@ -644,6 +645,7 @@ moves:
         name: Forge a Bond
         roll_type: progress_roll
         type: move
+        track_type: connection
         tracks:
           category: Connection
         trigger:
@@ -951,6 +953,7 @@ moves:
         name: Finish an Expedition
         roll_type: progress_roll
         type: move
+        track_type: expedition
         tracks:
           category: Expedition
         trigger:
@@ -1296,6 +1299,7 @@ moves:
         name: Take Decisive Action
         roll_type: progress_roll
         type: move
+        track_type: combat
         tracks:
           category: Combat
         trigger:
@@ -2547,6 +2551,7 @@ moves:
         name: Finish the Scene
         roll_type: progress_roll
         type: move
+        track_type: scene_challenge
         tracks:
           category: Scene Challenge
         trigger:

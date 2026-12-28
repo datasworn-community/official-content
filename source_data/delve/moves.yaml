@@ -261,6 +261,7 @@ moves:
           page: 40
         roll_type: progress_roll
         type: move
+        track_type: delve
         tracks:
           category: Delve
         trigger:
